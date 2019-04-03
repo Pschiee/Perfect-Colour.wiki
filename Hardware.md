@@ -33,7 +33,7 @@ The machine must fulfil the following mechanical requirements in order to be a c
  Five 30ml syringes holding the five colours
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Syringe.JPG" 
-	 title="Syringe" width="130" height="170" ></a></p>
+	 title="Syringe" width="230" height="270" ></a></p>
 
 - **Carousel:**
 
