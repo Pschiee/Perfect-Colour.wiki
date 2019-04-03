@@ -107,7 +107,8 @@ It is important to note that the constructed result might be different depending
 
 
 
-NOTE: All the 3D solidworks models are available on: 
+
+**NOTE:** All the 3D solidworks models are available on: 
 https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
  <p align="right">
  <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Perfect_Colour_Logo_01.png" 
