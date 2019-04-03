@@ -87,10 +87,15 @@ The biggest parts, like the carousel or the table structure, were manufactured o
 
  
  ## 4. Preview
+When built, the final design should look similar to the below picture: 
  <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Structure%20nice%20angle.JPG" 
 	 title="Final Structure" width="550" height="590" ></a></p>
 
+It is important to note that the constructed result might be different depending on availability of materials, but this is a good base. 
+
+NOTE: All the 3D solidworks models are available on: 
+https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
  <p align="right">
  <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Perfect_Colour_Logo_01.png" 
 	 title="Perfect Colour" width="50" height="50" ></a></p>
