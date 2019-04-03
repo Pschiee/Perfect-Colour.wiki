@@ -9,13 +9,17 @@
 ## 1. Requirements
 The machine must fulfil the following mechanical requirements in order to be a competent product:
 
-- Sizing: must be relatively small for two reasons. First being making it cheaper and easier to manufacture and the second being that I will be easier to handle by the customers.
+- **Sizing:** must be relatively small for two reasons. First being making it cheaper and easier to manufacture and the second being that I will be easier to handle by the customers.
 
-- Durability: The product is meant to bring a cost saving to the costumers by saving money on their paints. This would only be possible over a relatively long period of time. Therefore, strong materials, like metals, should be used.
+-** Durability:** The product is meant to bring a cost saving to the costumers by saving money on their paints. This would only be possible over a relatively long period of time. Therefore, strong materials, like metals, should be used.
 
-- Weight: Again, in order to make it user friendly and easy to transport, it cannot be too heavy. Therefore, the use of light but durable materials (like aluminium) is probably the best idea.
+- **Weight:** Again, in order to make it user friendly and easy to transport, it cannot be too heavy. Therefore, the use of light but durable materials (like aluminium) is probably the best idea.
 
-- Ease of use: The machine should be usable with no difficulties by any costumer with no previous mechanical experience. The costumers are in charge of loading the paint onto the syringes, therefore the latter should be easy to load on and off the carousel without causing any damage t the syringes or the structure. This was taken into account for the mechanical design.
+- **Ease of use:** The machine should be usable with no difficulties by any costumer with no previous mechanical experience. The costumers are in charge of loading the paint onto the syringes, therefore the latter should be easy to load on and off the carousel without causing any damage t the syringes or the structure. This was taken into account for the mechanical design.
+
+-**Paint Storage:** The paints must be stored safely in order to be used for the mixing. Acrylic paint dries out quite quickly compared to other paints, such as oils. Therefore, it is important to have a well insulated container. The syringes must therefore be well sealed when not in use.
+
+- **Mantainability:** The customer will be responsible to maintain the machine, so it must therefore be durable and easy to clean. There cannot be any wearable parts, unless a replacement or extras are provided. Additionally the paint will have to be cleaned after every use. This has been made easy, as the user will only have to clean the small plate where the paint is mixed. More than one plate can be provided. In addition, they must clean the head of the syringes before closing it to prevent clogging.
 
  ##  2. Design Description
  The Perfect Colour Machine consists of a caroussel that holds 5 syringes containing the CMYK(Cyan, Magenta, Yellow and Key) plus white colours.The caroussel is held up by a table-like structure and the paint is disposed onto a palette (or plate) which is on top of a weight sensor.
