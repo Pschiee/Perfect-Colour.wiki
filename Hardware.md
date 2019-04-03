@@ -34,14 +34,14 @@ The machine must fulfil the following mechanical requirements in order to be a c
  The main parts of the structure are summarised below:
 - **Syringes:**
 
- Five 30ml syringes holding the five colours
+ The syringes cannot be too thin and tall, unless you have a very long linear actuator available. For this design five 30ml syringes were used to hold the five acrylic colours.
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Syringe.JPG" 
 	 title="Syringe" width="230" height="270" ></a></p>
 
 - **Carousel:**
 
- To hold the paints.
+ This part hold the syringes and supports them enough so they can be pushed down by the linear actuator.
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Carousel%20assembly.JPG" 
 	 title="Caroussel" width="230" height="270" ></a></p>
@@ -49,9 +49,9 @@ The machine must fulfil the following mechanical requirements in order to be a c
 - **Main structure:**
 
  This is the skeleton of the structure and it holds the main components of the machine, such as the carousel, the linear actuator that pushes the paint out, the motor that spins the carousel.
-It was originally intended to be the following:
+It was originally intended to be the following (note that this image includes the motor):
  <p align="left">
- <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Main%20Structure%20Table.JPG" 
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Original%20top%20of%20structure.JPG" 
 	 title="Main Structure" width="230" height="270" ></a></p>
  However, in order to simplify the manufacturing process a table like structure was build instead. This is a simpler mechanical design, but it is less user-friendly, as it makes the syringes less accessible. In addition, it is less aesthetically pleasing. However, due to the limited budget of the project, it was chosen to be the most feasible alternative.
  <p align="left">
