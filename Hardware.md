@@ -1,15 +1,26 @@
-Parts of the mechanical design have been designed and assembled using Solidworks. 
 	 
 ## Contents
- 1. Design Description
- 2. Parts
- 3. Manufacturing
- 4. Preview
+ **1. Requirements**
+ **2. Design Description**
+ **2. Parts**
+ **3. Manufacturing**
+ **4. Preview**
  
- ##  1. Design Description
+## 1. Requirements
+The machine must fulfil the following mechanical requirements in order to be a competent product:
+
+- Sizing: must be relatively small for two reasons. First being making it cheaper and easier to manufacture and the second being that I will be easier to handle by the customers.
+
+- Durability: The product is meant to bring a cost saving to the costumers by saving money on their paints. This would only be possible over a relatively long period of time. Therefore, strong materials, like metals, should be used.
+
+- Weight: Again, in order to make it user friendly and easy to transport, it cannot be too heavy. Therefore, the use of light but durable materials (like aluminium) is probably the best idea.
+
+- Ease of use: The machine should be usable with no difficulties by any costumer with no previous mechanical experience. The costumers are in charge of loading the paint onto the syringes, therefore the latter should be easy to load on and off the carousel without causing any damage t the syringes or the structure. This was taken into account for the mechanical design.
+
+ ##  2. Design Description
  The Perfect Colour Machine consists of a caroussel that holds 5 syringes containing the CMYK(Cyan, Magenta, Yellow and Key) plus white colours.The caroussel is held up by a table-like structure and the paint is disposed onto a palette (or plate) which is on top of a weight sensor.
  
- ## 2. Parts
+ ## 3. Parts
  The main parts of the structure are summarised below:
 - **Syringes:**
 
@@ -40,7 +51,7 @@ Parts of the mechanical design have been designed and assembled using Solidworks
 	 title="3 attachments" width="170" height="170" ></a></p>
  
 
- ## 3. Manufacturing
+ ## 4. Manufacturing
  
  The parts were manufactured individually using different materials. However, aluminium was used for the most important parts to make it more durable. Other materials might not be able to withstand the torques produced by the spin of the caroussel. Therefore, the caroussel was manufactured in aluminium and aluminium rods were used for all connections.
  
