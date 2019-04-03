@@ -8,6 +8,8 @@ Welcome to the Perfect-Colour wiki!
 
 **3. Hardware**
 
+**4. PCB**
+
 ## 1. Project Requirements
 
 The one and most important requirement is to create a real-time application in order to solve a real-life problem.
