@@ -40,14 +40,14 @@ The machine must fulfil the following mechanical requirements in order to be a c
  To hold the paints.
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Carousel%20assembly.JPG" 
-	 title="Caroussel" width="130" height="170" ></a></p>
+	 title="Caroussel" width="230" height="270" ></a></p>
  
 - **Main structure:**
 
  Table shaped. Holds the carousel, the linear actuator that pushes the paint out, the motor that spins the carousel.
  <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Main%20Structure%20Table.JPG" 
-	 title="Main Structure" width="130" height="170" ></a></p>
+	 title="Main Structure" width="230" height="270" ></a></p>
  
 - **Attachment parts:**
 
@@ -56,17 +56,17 @@ The machine must fulfil the following mechanical requirements in order to be a c
 Linear Actuator with the attachment part:
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Linear%20Actuator%20plus%20attachment.JPG" 
-	 title="Linear Actuator plus attachment" width="170" height="170" ></a></p>
+	 title="Linear Actuator plus attachment" width="270" height="270" ></a></p>
 
  Motor with attachment part:
  <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Motor%20plus%20attachment.JPG" 
-	 title="Motor with attachment" width="170" height="170" ></a></p>
+	 title="Motor with attachment" width="270" height="270" ></a></p>
 
 Shaft adjuster:
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Shaft%20Adjuster.JPG" 
-	 title="Shaft Adjuster" width="170" height="170" ></a></p>
+	 title="Shaft Adjuster" width="270" height="270" ></a></p>
  
  ## 4. Manufacturing
  
@@ -75,7 +75,7 @@ Shaft adjuster:
  ## 4. Preview
  <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Structure%20nice%20angle.JPG" 
-	 title="Final Structure" width="350" height="390" ></a></p>
+	 title="Final Structure" width="550" height="590" ></a></p>
 
  <p align="right">
  <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Perfect_Colour_Logo_01.png" 
