@@ -28,7 +28,7 @@ The machine must fulfil the following mechanical requirements in order to be a c
 - **Accuracy**: In order t mix the perfect colour, the paint proportions must be extremely accurate. Therefore, the weight sensor must be placed correctly under the mixing plate, to accurately sense the falling paint. In addition, there must be no leaking of extra paint.
 
  ##  2. Design Description
- The Perfect Colour Machine consists of a caroussel that holds 5 syringes containing the CMYK(Cyan, Magenta, Yellow and Key) plus white colours.The caroussel is held up by a table-like structure and the paint is disposed onto a palette (or plate) which is on top of a weight sensor.
+ The Perfect Colour Machine consists of a carousel that holds 5 syringes containing the CMYK(Cyan, Magenta, Yellow and Key) plus white colours.The carousel is suspended from a table-like structure and is spun by a motor which gets the correct syringe on top of the mixing plate. The paint is disposed onto a palette (or plate) thanks to the linear actuator, that pushes the syringes down. The palette sits on top of a weight sensor that ensures the paint proportions are accurate. Once the colour is chosen by the customer, the first colour is released until the wight sensor sends a "stop" signal. Then the carousel will rotate 72 degrees, making the next colour sit on top of the plate. Again, this colour will be released to the correct proportion, and the process will be repeated for the 5 colours.
  
  ## 3. Parts
  The main parts of the structure are summarised below:
@@ -48,7 +48,12 @@ The machine must fulfil the following mechanical requirements in order to be a c
  
 - **Main structure:**
 
- Table shaped. Holds the carousel, the linear actuator that pushes the paint out, the motor that spins the carousel.
+ This is the skeleton of the structure and it holds the main components of the machine, such as the carousel, the linear actuator that pushes the paint out, the motor that spins the carousel.
+It was originally intended to be the following:
+ <p align="left">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Main%20Structure%20Table.JPG" 
+	 title="Main Structure" width="230" height="270" ></a></p>
+ However, in order to simplify the manufacturing process a table like structure was build instead. This is a simpler mechanical design, but it is less user-friendly, as it makes the syringes less accessible. In addition, it is less aesthetically pleasing. However, due to the limited budget of the project, it was chosen to be the most feasible alternative.
  <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Main%20Structure%20Table.JPG" 
 	 title="Main Structure" width="230" height="270" ></a></p>
@@ -76,8 +81,10 @@ Shaft adjuster:
 In order to connect all the main parts of the structure.
 
  ## 4. Manufacturing
- 
- The parts were manufactured individually using different materials. However, aluminium was used for the most important parts to make it more durable. Other materials might not be able to withstand the torques produced by the spin of the caroussel. Therefore, the caroussel was manufactured in aluminium and aluminium rods were used for all connections.
+Once the 3D design was completed, the manufacturing process was carried out. 
+ The parts were manufactured individually using different materials. However, aluminium was used for the most important parts to make it more durable. Other materials might not be able to withstand the torques produced by the spin of the carousel. Therefore, the carousel was manufactured in aluminium and aluminium rods were used for all connections.
+The biggest parts, like the carousel or the table structure, were manufactured on the Rankine Mechanical Lab.
+
  
  ## 4. Preview
  <p align="center">
