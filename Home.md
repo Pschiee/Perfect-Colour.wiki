@@ -15,9 +15,12 @@ The one and most important requirement is to create a real-time application in o
 ## 2. The problem
 
 Whether you are an experienced or novice painter, you understand the pain of mixing colours. 
-You want that exact colour for your painting but it is taking you a lot of trial and error to obtain it. Therefore, a lot of paint is wasted and this is not good for your pockets.
-Your final colour is similar, but is it exactly  the colour you wanted?
-Are you buying lots of expensive non-primary colours just to use them once because it is easier than producing the colour yourself? 
+
+* You want that exact colour for your painting but it is taking you a lot of trial and error to obtain it. Therefore, a lot of paint is wasted and this is not good for your pockets.
+
+* Your final colour is similar, but is it exactly  the colour you wanted?
+
+* Are you buying lots of expensive non-primary colours just to use them once because it is easier than producing the colour yourself? 
 
 We can fix this!
 
