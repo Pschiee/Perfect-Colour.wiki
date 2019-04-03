@@ -67,7 +67,10 @@ Shaft adjuster:
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Shaft%20Adjuster.JPG" 
 	 title="Shaft Adjuster" width="270" height="270" ></a></p>
- 
+
+ - **Shafts, Screws and rods**: 
+In order to connect all the main parts of the structure.
+
  ## 4. Manufacturing
  
  The parts were manufactured individually using different materials. However, aluminium was used for the most important parts to make it more durable. Other materials might not be able to withstand the torques produced by the spin of the caroussel. Therefore, the caroussel was manufactured in aluminium and aluminium rods were used for all connections.
