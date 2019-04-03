@@ -52,7 +52,7 @@ The machine must fulfil the following mechanical requirements in order to be a c
 It was originally intended to be the following (note that this image includes the motor):
  <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Original%20top%20of%20structure.JPG" 
-	 title="Main Structure" width="230" height="270" ></a></p>
+	 title="Main Structure" width="200" height="270" ></a></p>
  However, in order to simplify the manufacturing process a table like structure was build instead. This is a simpler mechanical design, but it is less user-friendly, as it makes the syringes less accessible. In addition, it is less aesthetically pleasing. However, due to the limited budget of the project, it was chosen to be the most feasible alternative.
  <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Main%20Structure%20Table.JPG" 
@@ -65,7 +65,7 @@ It was originally intended to be the following (note that this image includes th
 Linear Actuator with the attachment part:
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Linear%20Actuator%20plus%20attachment.JPG" 
-	 title="Linear Actuator plus attachment" width="270" height="270" ></a></p>
+	 title="Linear Actuator plus attachment" width="250" height="270" ></a></p>
 
  Motor with attachment part:
  <p align="left">
@@ -82,15 +82,19 @@ In order to connect all the main parts of the structure.
 
  ## 4. Manufacturing
 Once the 3D design was completed, the manufacturing process was carried out. 
- The parts were manufactured individually using different materials. However, aluminium was used for the most important parts to make it more durable. Other materials might not be able to withstand the torques produced by the spin of the carousel. Therefore, the carousel was manufactured in aluminium and aluminium rods were used for all connections.
+ 
+The parts were manufactured individually using different materials. However, aluminium was used for the most important parts to make it more durable. Other materials might not be able to withstand the torques produced by the spin of the carousel. Therefore, the carousel was manufactured in aluminium and aluminium rods were used for all connections.
+
 The biggest parts, like the carousel or the table structure, were manufactured on the Rankine Mechanical Lab.
+
+Unfortunately, the table like structure had to be produced on a less durable material (wood), due to budget limitations. However, if more resources are available we highly recommend using aluminium or a stronger material that will withstand the loads of the carousel better.
 
  
  ## 4. Preview
 When built, the final design should look similar to the below picture: 
  <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Structure%20nice%20angle.JPG" 
-	 title="Final Structure" width="550" height="590" ></a></p>
+	 title="Final Structure" width="530" height="590" ></a></p>
 
 It is important to note that the constructed result might be different depending on availability of materials, but this is a good base. 
 
