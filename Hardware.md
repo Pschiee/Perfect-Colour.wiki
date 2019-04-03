@@ -1,9 +1,13 @@
 	 
 ## Contents
  **1. Requirements**
+
  **2. Design Description**
+
  **2. Parts**
+
  **3. Manufacturing**
+
  **4. Preview**
  
 ## 1. Requirements
