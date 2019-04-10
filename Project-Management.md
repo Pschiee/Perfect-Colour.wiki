@@ -4,7 +4,7 @@ A User Stories Diagram was created before the design in order to see what we wan
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Epics%20and%20User%20Stories.jpg%20(1).jpg" 
-	 title="Silviya" width="850" height="450" ></a></p>
+	 title="Silviya" width="950" height="450" ></a></p>
 
 
 ## Workload Division ##
