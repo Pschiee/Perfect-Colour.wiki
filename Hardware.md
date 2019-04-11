@@ -112,7 +112,9 @@ The parts were manufactured individually using different materials. However, alu
 
 The biggest parts, like the carousel or the table structure, were manufactured on the Rankine Mechanical Lab.
 
-Unfortunately, the base structure had to be produced on a less durable material (wood), due to budget limitations. However, if more resources are available we highly recommend using aluminium or a stronger material that will withstand the loads of the carousel better.
+Unfortunately, the base structure had to be produced on a less durable material (wood), due to budget limitations. However, if more resources are available we highly recommend using aluminium or a stronger material that will withstand the loads of the structure better.
+
+After the parts were manufactured, they were spray painted on different colours in order to achieve a more appealing aesthetic.
 
  
  ## 4. Preview
@@ -127,8 +129,12 @@ It is important to note that the constructed result might be different depending
 The first image shows part of the manufactured product (the skeleton,the carousel, the base wooden frame):
 <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
-	 title="Manufactured Parts" width="260" height="300" ></a></p>
+	 title="Manufactured Parts" width="240" height="300" ></a></p>
 
+The final product looked like this:
+<p align="center">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
+	 title="Manufactured Final Product" width="240" height="300" ></a></p>
 
 **NOTE:** All the 3D solidworks models are available on: 
 
