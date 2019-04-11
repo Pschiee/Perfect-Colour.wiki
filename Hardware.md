@@ -59,7 +59,7 @@ It was originally intended to be the following (note that this image includes th
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Original%20top%20of%20structure.JPG" 
 	 title="Main Structure" width="200" height="270" ></a></p>
 
- However, in order to simplify the manufacturing process a table like structure was build instead. This is a simpler mechanical design, but it is less user-friendly, as it makes the syringes less accessible. In addition, it is less aesthetically pleasing. Nevertheless, due to the limited budget of the project, it was chosen to be the most feasible alternative.
+ However, in order to simplify the manufacturing process a table like structure was build instead. This is a simpler mechanical design, but it is less user-friendly, as it makes the syringes less accessible. In order to guarantee easy access to the syringes, a hole to fit one syringe at a time was made on the top plate. Unfortunately, this design is also less aesthetically pleasing. Nevertheless, due to the limited budget of the project, it was chosen to be the most feasible alternative.
  <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Main%20Structure%20Table.JPG" 
 	 title="Main Structure" width="230" height="270" ></a></p>
@@ -72,6 +72,7 @@ Linear Actuator with the attachment part:
   <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Linear%20Actuator%20plus%20attachment.JPG" 
 	 title="Linear Actuator plus attachment" width="250" height="270" ></a></p>
+This part was modified slightly on the manufacture process to include a section to trap the actuator in, so it can travel up and down pushing the syringe.
 
  Motor with attachment part:
  <p align="left">
@@ -83,8 +84,11 @@ Shaft adjuster:
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Shaft%20Adjuster.JPG" 
 	 title="Shaft Adjuster" width="270" height="270" ></a></p>
 
- - **Shafts, Screws and rods**: 
+ - **Shafts, Screws and rods:** 
 In order to connect all the main parts of the structure.
+
+- **Base:**
+It supports the structure (holds it in place), and the palette and weight sensor. It is a simple box that has been manufactured on wood. It includes some additional space to store some acrylic paints.
 
  ## 4. Manufacturing
 
