@@ -10,6 +10,8 @@
 
  **4. Preview**
  
+**5. Manufactured Product**
+
 ## 1. Requirements
 
 The machine must fulfil the following mechanical requirements in order to be a competent product:
