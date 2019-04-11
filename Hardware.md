@@ -95,14 +95,14 @@ Wooden Frame:
 It supports the structure by holding it in place.
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Frame%202.jpeg" 
-	 title="Wooden Frame" width="250" height="270" ></a></p>
+	 title="Wooden Frame" width="230" height="270" ></a></p>
 
 Box:
 
 It is a simple box that has been manufactured on wood. It supports the weight sensor and mixing plate. Additionally, it includes some extra space for the user to store some acrylic paints.
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Box%20Base.jpeg" 
-	 title="Wooden Frame" width="250" height="270" ></a></p>
+	 title="Wooden Frame" width="500" height="270" ></a></p>
 
  ## 4. Manufacturing
 
