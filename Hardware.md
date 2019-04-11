@@ -125,6 +125,13 @@ When built, the final design should look similar to the below picture:
 
 It is important to note that the constructed result might be different depending on availability of materials, but this is a good base. 
 
+
+**NOTE:** All the 3D solidworks models are available on: 
+
+https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
 ## 5. Manufactured Product
 The first image shows part of the manufactured product (the skeleton,the carousel, the base wooden frame):
 <p align="center">
@@ -135,10 +142,3 @@ The final product looked like this:
 <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
 	 title="Manufactured Final Product" width="320" height="400" ></a></p>
-
-**NOTE:** All the 3D solidworks models are available on: 
-
-https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
- <p align="right">
- <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Perfect_Colour_Logo_01.png" 
-	 title="Perfect Colour" width="70" height="70" ></a></p>
