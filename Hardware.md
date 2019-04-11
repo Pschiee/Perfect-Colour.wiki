@@ -88,7 +88,16 @@ Shaft adjuster:
 In order to connect all the main parts of the structure.
 
 - **Base:**
-It supports the structure (holds it in place), and the palette and weight sensor. It is a simple box that has been manufactured on wood. It includes some additional space to store some acrylic paints.
+The base is composed by two parts:
+
+Wooden Frame:
+It supports the structure by holding it in place.
+<p align="left">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Wooden%20frame.jpg" 
+	 title="Wooden Frame" width="250" height="270" ></a></p>
+
+Box:
+It is a simple box that has been manufactured on wood. It includes some additional space to store some acrylic paints.
 
  ## 4. Manufacturing
 
@@ -98,7 +107,7 @@ The parts were manufactured individually using different materials. However, alu
 
 The biggest parts, like the carousel or the table structure, were manufactured on the Rankine Mechanical Lab.
 
-Unfortunately, the table like structure had to be produced on a less durable material (wood), due to budget limitations. However, if more resources are available we highly recommend using aluminium or a stronger material that will withstand the loads of the carousel better.
+Unfortunately, the base structure had to be produced on a less durable material (wood), due to budget limitations. However, if more resources are available we highly recommend using aluminium or a stronger material that will withstand the loads of the carousel better.
 
  
  ## 4. Preview
