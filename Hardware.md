@@ -95,14 +95,14 @@ Wooden Frame:
 It supports the structure by holding it in place.
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Frame%202.jpeg" 
-	 title="Wooden Frame" width="230" height="270" ></a></p>
+	 title="Wooden Frame Base" width="230" height="270" ></a></p>
 
 Box:
 
 It is a simple box that has been manufactured on wood. It supports the weight sensor and mixing plate. Additionally, it includes some extra space for the user to store some acrylic paints.
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Box%20Base.jpeg" 
-	 title="Wooden Frame" width="500" height="270" ></a></p>
+	 title="Wooden Box Base" width="500" height="270" ></a></p>
 
  ## 4. Manufacturing
 
@@ -124,7 +124,11 @@ When built, the final design should look similar to the below picture:
 It is important to note that the constructed result might be different depending on availability of materials, but this is a good base. 
 
 ## 5. Manufactured Product
-The first image shows part of the manufactured product (the skelleton,the caroussel
+The first image shows part of the manufactured product (the skeleton,the carousel, the base wooden frame):
+<p align="center">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
+	 title="Manufactured Parts" width="260" height="300" ></a></p>
+
 
 **NOTE:** All the 3D solidworks models are available on: 
 
