@@ -134,7 +134,7 @@ The first image shows part of the manufactured product (the skeleton,the carouse
 The final product looked like this:
 <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
-	 title="Manufactured Final Product" width="240" height="300" ></a></p>
+	 title="Manufactured Final Product" width="340" height="400" ></a></p>
 
 **NOTE:** All the 3D solidworks models are available on: 
 
