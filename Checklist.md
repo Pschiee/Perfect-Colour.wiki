@@ -1,12 +1,15 @@
 **1. Assessment of the responsiveness of the application in the context of the task / environment.**
 
 
-**2. Overall latency permitted between physcial event and output (control output or display of data).**
+**2. Overall latency permitted between physical event and output (control output or display of data).**
 
 
 **3. What deadlines need to be met?**
 
 There were several low level deadlines, but the most important ones were the following:
+
+- Logo Design by end of January:
+The logo represents the product and brand. Therefore, it must represent the product correctly and it must be visually appealing (specially when our target market is artists). In addition, the logo will be included in all social medias, the website, the Gthub,etc. Therefore, it must have a great quality so it can be manipulated and well seen with different backgrounds (dark or white) and different sizes. For that reason the logo was produced in 5 different formats and vectorized to make it have a good quality in any scenario.
 
 - Mechanical Design by the end of February: 
 Including 3D drawings.The structure should be designed by the end of February in order to allow plenty of time to manufacture. Leaving a long manufacturing time is necessary, as many parts have to be manufactured by external people on the mechanical lab, which is overloaded with work. Therefore, it takes them atleast a month to deal with orders. This goal was accomplished.
@@ -39,6 +42,9 @@ This was done as it is an essential  in order tomanage enquiries (if there were 
 
 - Social Media Accounts created by end of January:
 This was set in order to have enough time to promote the product before the release. An account on several platforms such as Twitter, Facebook, Instagram or Pinterest was created.
+
+- Regular Updates on the Progress of the project:
+This was accomplished, and particularly good on Instagram, where you could not only make publications, but also post "stories" showing what is going on at that very moment.
 
 **4. What is the sampling rate?**
 
@@ -75,7 +81,7 @@ This was set in order to have enough time to promote the product before the rele
 
 **15. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**
 
-The roles of the team areexplained on the Project Management Section of the wiki. The roles were split according to the area of experteese of each team member. However,it was decided that allt he team members would contribute and help out with eacg section,so themaximum learning benefit could be obtained. Additionally, the teamworked together onthe same space and had regular meetings, which ensured a smooth runnig of the project and that every team member would beupdated of the other areas of the project they were not in charge of. The constant team work ensured a correct balance of responsibilities and workload. It also ensured that no team mate was behind and everyonewas valuably contributing to the project.
+The roles of the team are explained on the Project Management Section of the wiki. The roles were split according to the area of expertise of each team member. However,it was decided that all the team members would contribute and help out with each section,so the maximum learning benefit could be obtained. Additionally, the team worked together on the same space and had regular meetings, which ensured a smooth running of the project and that every team member would be updated of the other areas of the project they were not in charge of. The constant team work ensured a correct balance of responsibilities and workload. It also ensured that no team mate was behind and everyone was equally contributing to the project.
 
 **16. How much time is allocated to hard, software and debugging and how is this interleaved?**
 
@@ -86,7 +92,8 @@ The roles of the team areexplained on the Project Management Section of the wiki
 **18. What is the release strategy / publication / publicity?**
 **How is that measured and deemed to be successful?**
 
-
+The product was publicised from January on all the social media platforms. The target was to obtain followers that would be potential costumers (artists). Therefore, several art pages were followed and a network with several artists was created. The publicity was done through several posts anticipating the release of the project (including a countdown on Instagram) and updating on the progress of the design and manufacturing process. In addition, some 
+fun posts were done to, to give a friendly image and entertain the audience. On the final two weeks before the release, the social media posts were increased, to give the audience a more constant reminder of what is coming.
 **19. Would users of social media or generally users would like it and share it?**
 
 
