@@ -94,6 +94,11 @@ The roles of the team are explained on the Project Management Section of the wik
 
 The product was publicised from January on all the social media platforms. The target was to obtain followers that would be potential costumers (artists). Therefore, several art pages were followed and a network with several artists was created. The publicity was done through several posts anticipating the release of the project (including a countdown on Instagram) and updating on the progress of the design and manufacturing process. In addition, some 
 fun posts were done to, to give a friendly image and entertain the audience. On the final two weeks before the release, the social media posts were increased, to give the audience a more constant reminder of what is coming.
+
+The final product was released with proper pictures and videos demonstrating that the product works.
+
+The team focused mainly on promotion through Instagram, as this is the most used social media by our target audience (young artists). In addition, it has the feature of being able to share stories, which connects you further with the followers. The objective on Instagram was to obtain at least 50 followers coming from preferably artistic or technological backgrounds. This was achieved. Additionally, we aimed to engage the audience and get them to comment and share our posts, which happened in several occasions. Therefore, the social media campaign was deemed to be successful. Nevertheless, all social networks were used and promoted.
+
 **19. Would users of social media or generally users would like it and share it?**
 
 
