@@ -1,5 +1,10 @@
 **- First Prototype:**
+The first version of the PCB...
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PCB%20Draft.jpg" 
+	 title="PCB Draft" width="600" height="350" ></a></p>
 
+Chnages...? (Silviya)
 **- Final Design:**
 
 The final design can be seen on the following images: 
