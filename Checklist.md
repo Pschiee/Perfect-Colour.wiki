@@ -15,8 +15,7 @@ Including 3D drawings.The structure should be designed by the end of February in
 This goal was challenging to mee, as the mechanical lab wasoverloadedon work, and despite the constant reminders, it was hard to obtain things from them. Despite this was taken into account in the planning phase, it was not expected to take so long, and therefore the building process got shifted backwards.
 
 - Manufature Mechanical Product by 7th of March:
-
-This process should begin as soon as the mechanical parts are obtained and should be finished by the first week of March in order to allow time to test the final product. However, due to the delay in obtaining some parts from theMechanical Worksho, this goal was not met on time and th manufacture process was completely finished by the 13th of May.Nevertheless, the most important parts (caroussel and main structure with the adapters) were obtained and put together on time, leaving the last part to the manufacture of the base and box for the product and itsintegration.
+This process should begin as soon as the mechanical parts are obtained and should be finished by the first week of March in order to allow time to test the final product. However, due to the delay in obtaining some parts from theMechanical Worksho, this goal was not met on time and th manufacture process was completely finished by the 13th of May.Nevertheless, the most important parts (caroussel and main structure with the adapters) were obtained and put together on time, leaving the last part to the manufacture of the base and box for the product and its integration with the main structure.
 
 - PCB Prototype Design by end of February:
 This goal was accomplished on time. This allowed plenty of time to manufacture and test the prototype and making any adjustments tot he design before the next dealine.
@@ -24,7 +23,22 @@ This goal was accomplished on time. This allowed plenty of time to manufacture a
 - PCB Final Design by end of March:
 This was again accomplished, with spare time before the deadline, so enough ime was allowed to mannufacture the PCB
 
-- PCB Manufacture by mid April: 
+- PCB Manufactureand test by mid April: 
+A final functioning model of the PCB was finished (manufactured and tested) by the 7th of April.
+
+- Initial components outsourced and ordered by the end of January:
+This would allow plenty of margin for changes, deivery problems, or faulty components. It was good to allow time for this, as several componentshave to be changed and new things had to be ordered afterwards.
+
+- Motor Code by ???: 
+This wouldbe the code that would spin the motor to the correct positionings for the paint.
+
+- Weight Sensor Code by ???:
+
+- Create email account for the Product by mid-january:
+This was done as it is an essential  in order tomanage enquiries (if there were any) and create social media accounts.
+
+- Social Media Accounts created by end of January:
+This was set in order to have enough time to promote the product before the release. An account on several platforms such as Twitter, Facebook, Instagram or Pinterest was created.
 
 **4. What is the sampling rate?**
 
