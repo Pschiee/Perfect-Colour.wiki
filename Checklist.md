@@ -6,6 +6,25 @@
 
 **3. What deadlines need to be met?**
 
+There were several low level deadlines, but the most important ones were the following:
+
+- Mechanical Design by the end of February: 
+Including 3D drawings.The structure should be designed by the end of February in order to allow plenty of time to manufacture. Leaving a long manufacturing time is necessary, as many parts have to be manufactured by external people on the mechanical lab, which is overloaded with work. Therefore, it takes them atleast a month to deal with orders. This goal was accomplished.
+
+- Obtain all the main manufactured parts by the end of March:
+This goal was challenging to mee, as the mechanical lab wasoverloadedon work, and despite the constant reminders, it was hard to obtain things from them. Despite this was taken into account in the planning phase, it was not expected to take so long, and therefore the building process got shifted backwards.
+
+- Manufature Mechanical Product by 7th of March:
+
+This process should begin as soon as the mechanical parts are obtained and should be finished by the first week of March in order to allow time to test the final product. However, due to the delay in obtaining some parts from theMechanical Worksho, this goal was not met on time and th manufacture process was completely finished by the 13th of May.Nevertheless, the most important parts (caroussel and main structure with the adapters) were obtained and put together on time, leaving the last part to the manufacture of the base and box for the product and itsintegration.
+
+- PCB Prototype Design by end of February:
+This goal was accomplished on time. This allowed plenty of time to manufacture and test the prototype and making any adjustments tot he design before the next dealine.
+
+- PCB Final Design by end of March:
+This was again accomplished, with spare time before the deadline, so enough ime was allowed to mannufacture the PCB
+
+- PCB Manufacture by mid April: 
 
 **4. What is the sampling rate?**
 
