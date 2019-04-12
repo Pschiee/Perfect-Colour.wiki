@@ -101,7 +101,7 @@ The team focused mainly on promotion through Instagram, as this is the most used
 
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Instagram%20Comments%20Perfect%20Colour.jpg" 
-	 title="Instagram Comments" width="70" height="70" ></a></p>
+	 title="Instagram Comments" width="300" height="300" ></a></p>
 
 **19. Would users of social media or generally users would like it and share it?**
 
