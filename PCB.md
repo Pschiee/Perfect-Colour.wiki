@@ -16,3 +16,9 @@ The final design can be seen on the following images:
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PCB%20Final%20Design%202.jpg" 
 	 title="PCB Final Design 1" width="600" height="350" ></a></p>
+
+Once manufactured, it looked like the following:
+
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Final%20PCB%20Manufactured%201.jpg" 
+	 title="PCB Final Design 1" width="250" height="350" ></a></p>
