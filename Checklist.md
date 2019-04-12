@@ -54,18 +54,23 @@ This was accomplished, and particularly good on Instagram, where you could not o
 
 **6. How does the buffering impact on the realtime performance and how much latency is introduced?**
 
+The buffering does introduce some latency. Some latency is introduced during the weight sensing, because a running averague has been taken. This can affect the paint dispensing, as the machine might dispense too much paint, therefore not obtaining the correct colour.
 
 **7. Postprocessing of data and how that introduces latencies / processor load?**
 
+There is no postprocesing of data.
 
 **8. How many channels?**
 
+There is only one channel??
 
 **9. What bus protocol should be used (I2C, SPI, ...) and why?**
 
+Callum
 
 **10. Low level implementation: kernel or userspace and why?**
 
+Callum
 
 **11. Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.**
 
@@ -109,7 +114,13 @@ As shown above, the product was warmly welcomed by many social media users and s
 
 **20. Measurement of success of the application in the context of the problem given and evaluation of it.**
 
+After multiple tests we would deem the product to be a success for several reasons:
+
+- The problem given (hard to mix the exact colour you want with acrylics) is solve with Perfect Colour producing it for you
+
+- It not only solves the problem, but it solves it on an efficient manner, as it produces the new colour faster than a human would, it avoids wastage of paint (through trial and error), allow you to get the exact amount of paint you want an it will get you a more accurate colour. In addition, it brings a cost saving to the user, as they only need to invest in 5 primary colours, which are cheaper than specific colours.
 
 **21. Originality of the project, impact, usefulness and able to demonstrate realtime performance.**
 
+The project is definitively original, as no one has done an acrylic mixing machine before. It is rare for engineering and art to mix together, or for engineers to target making art more efficient. When the idea was thought of, it was consulted with several Fine Arts students. They had never thought of it before. When enquired how did they obtain the colour they desired, the answers were something along the lines of "there are techniques, but it is mainly trial and error". They all agree it is something that gets easier with time, however there is a lot of paint wasted on the process, and not every artist is willing to go through this long learning curve. Many of them will just choose to buy already made colours, which are pricey. However, none of them had thought of the existence of a machine like this. In addition, they were asked if they knew how the colours works mathematically (i.e. how to obtain the perfect proportions). None of them did. It is something intuitive for them. This is where engineering can come in handy, with heir objective and technical perspective on the problem, they just have to figure out the "mathematics of acrylics".
 
