@@ -109,8 +109,11 @@ It can be made so it has drawers that open and close, therefore when closed the 
 
 Wrapping Box:
 
-This simply wraps the whole mechanical structure produced 
+This simply wraps the whole mechanical structure produced in aluminium. It has two purposes: to protect the structure and to make the whole machine more movable. That way it is easy for the user to transport it to wherever they want to use it without the machine being damaged. It can be seen in the following picture:
 
+<p align="left">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Wrapping%20Box.jpg" 
+	 title="Wooden Wrapping Box" width="500" height="270" ></a></p>
 
  ## 4. Manufacturing
 
