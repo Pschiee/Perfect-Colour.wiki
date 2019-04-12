@@ -99,12 +99,18 @@ It supports the structure by holding it in place.
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Frame%202.jpeg" 
 	 title="Wooden Frame Base" width="230" height="270" ></a></p>
 
-Box:
+Bottom Box:
 
-It is a simple box that has been manufactured on wood. It supports the weight sensor and mixing plate. Additionally, it includes some extra space for the user to store some acrylic paints.
+It is a simple box that has been manufactured on wood. It supports the weight sensor and mixing plate. Additionally, it includes some extra space for the user to store the acrylic paints.
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Box%20Base.jpeg" 
 	 title="Wooden Box Base" width="500" height="270" ></a></p>
+It can be made so it has drawers that open and close, therefore when closed the weight sensor an the paints are protected in their respective drawers.
+
+Wrapping Box:
+
+This simply wraps the whole mechanical structure produced 
+
 
  ## 4. Manufacturing
 
