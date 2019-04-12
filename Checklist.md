@@ -42,6 +42,7 @@
 
 **15. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**
 
+The roles of the team areexplained on the Project Management Section of the wiki. The roles were split according to the area of experteese of each team member. However,it was decided that allt he team members would contribute and help out with eacg section,so themaximum learning benefit could be obtained. Additionally, the teamworked together onthe same space and had regular meetings, which ensured a smooth runnig of the project and that every team member would beupdated of the other areas of the project they were not in charge of. The constant team work ensured a correct balance of responsibilities and workload. It also ensured that no team mate was behind and everyonewas valuably contributing to the project.
 
 **16. How much time is allocated to hard, software and debugging and how is this interleaved?**
 
