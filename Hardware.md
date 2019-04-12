@@ -115,6 +115,12 @@ This simply wraps the whole mechanical structure produced in aluminium. It has t
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Wrapping%20Box.jpg" 
 	 title="Wooden Wrapping Box" width="270" height="270" ></a></p>
 
+All of the wooden structure assembled together can be seen on the picture below, however, this does not show the doors of the two bottom storage compartments.
+
+<p align="left">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Structure.jpg" 
+	 title="Wooden tructure" width="270" height="270" ></a></p>
+
  ## 4. Manufacturing
 
 Once the 3D design was completed, the manufacturing process was carried out. 
