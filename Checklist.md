@@ -38,7 +38,7 @@ This wouldbe the code that would spin the motor to the correct positionings for 
 - Weight Sensor Code by ???:
 
 - Create email account for the Product by mid-january:
-This was done as it is an essential  in order tomanage enquiries (if there were any) and create social media accounts.
+This was done as it is an essential  in order to manage enquiries (if there were any) and create social media accounts.
 
 - Social Media Accounts created by end of January:
 This was set in order to have enough time to promote the product before the release. An account on several platforms such as Twitter, Facebook, Instagram or Pinterest was created.
@@ -101,10 +101,11 @@ The team focused mainly on promotion through Instagram, as this is the most used
 
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Instagram%20Comments%20Perfect%20Colour.jpg" 
-	 title="Instagram Comments" width="300" height="300" ></a></p>
+	 title="Instagram Comments" width="400" height="400" ></a></p>
 
 **19. Would users of social media or generally users would like it and share it?**
 
+As shown above, the product was warmly welcomed by many social media users and shared. In addition, the product was discussed with several Fine Arts students when the project selection phase was going on, and he feedback was highly positive. It was considered a unique product, creative and  useful for many artists. Therefore, if the product was going to be launched for real, we believe it would be successful.
 
 **20. Measurement of success of the application in the context of the problem given and evaluation of it.**
 
