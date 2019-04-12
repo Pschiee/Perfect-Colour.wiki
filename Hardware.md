@@ -113,7 +113,7 @@ This simply wraps the whole mechanical structure produced in aluminium. It has t
 
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Wrapping%20Box.jpg" 
-	 title="Wooden Wrapping Box" width="500" height="270" ></a></p>
+	 title="Wooden Wrapping Box" width="270" height="270" ></a></p>
 
  ## 4. Manufacturing
 
