@@ -26,7 +26,7 @@ and data sheet)
 The stepper motor selected for the project requires a 12V supply. The initial design is using a power supply for testing. However, the final design will implement batteries through which the motor will be driven. Therefore, the user would be able to operate the paint dispenser anywhere. The prototype electrical design implements through hole a motor driver chip L298 as it is available at the electronics store. It requires two H-bridges which would rectify the output signal by the motor. The design features two pairs of decoupling capacitors (one electrolytic and one ceramic in parallel connected to ground). These are used to reduce the noise/oscillations of the system. Moreover, there is a heat sink implemented due to the amount of heat dissipated by the motor driver during the operation of the stepper motor.
 
 All components used within the prototype design of the electrical circuit are through hole due to their cost and availability at the electronics store.
-For the prototype, there are two 2-pin and one 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the stepper motor through jumper cables.
+For the prototype, there are five 2-pin and one 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the stepper motor through jumper cables.
 
 (References: https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8 )
 
