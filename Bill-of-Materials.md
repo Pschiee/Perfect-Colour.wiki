@@ -1,8 +1,5 @@
 The following table represents the bill of materials for the project.
 
-table, th, td {
-  border: 1px solid black;
-}
 <table style="width:100%">
   <caption>Perfect Colour Bill of Materials</caption>
   <tr>
