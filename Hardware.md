@@ -150,12 +150,12 @@ It is important to note that the constructed result might be different depending
 The first image shows some aluminium parts of the manufactured product (the skeleton,the carousel and the motor) plus the base wooden frame:
 <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
-	 title="Manufactured Parts" width="320" height="400" ></a></p>
+	 title="Manufactured Parts" width="300" height="400" ></a></p>
 
 The final product looked like this:
 <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
-	 title="Manufactured Final Product" width="320" height="400" ></a></p>
+	 title="Manufactured Final Product" width="300" height="400" ></a></p>
 
 
 https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
