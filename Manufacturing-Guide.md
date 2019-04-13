@@ -1,6 +1,6 @@
 In order to build this product both the electronics and the Mechanical components must be produced.
 
-## Harware ## 
+## Hardware ## 
 Electronics:
 
 You will need a stepper motor, an actuator and a weight sensor.
