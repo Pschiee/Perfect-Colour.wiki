@@ -19,7 +19,7 @@ The following table represents the bill of materials for the project.
     <td>  </td>
   </tr>
   <tr>
-    <td>Stepper Motor</td>
+    <th>Stepper Motor</th>
     <td>Implemented to rotate the carousel</td> 
     <td>10.70</td> 
     <td>1</td> 
@@ -27,7 +27,7 @@ The following table represents the bill of materials for the project.
     <td> <a href="https://www.adafruit.com/product/324?fbclid=IwAR3GwR4CQhVdYhT3cZNFeTGE3RfaLe5iUnt9qwcEn3wMOsOKjHMkQ6G65Xg">Click here</a> </td> 
   </tr>
   <tr>
-    <td>DC Motor</td>
+    <th>DC Motor</th>
     <td>Implemented as linear actuator</td> 
     <td>6.79</td> 
     <td>1</td> 
@@ -35,7 +35,7 @@ The following table represents the bill of materials for the project.
     <td> <a href="https://www.amazon.co.uk/Motor-Screw-Thread-Output-500RPM/dp/B0753H9G4Q/ref=sr_1_8?ie=UTF8&qid=1548698092&sr=8-8&keywords=linear%2Bactuator&th=1">Click here</a> </td> 
   </tr>
   <tr>
-    <td>Syringe</td>
+    <th>Syringe</th>
     <td>Implemented as paint container</td> 
     <td>12.99</td> 
     <td>1 (sold in 5s)</td> 
@@ -43,7 +43,7 @@ The following table represents the bill of materials for the project.
     <td> <a href="https://www.amazon.co.uk/100ml-Syringes-14Gx1-0-Needles-Storage/dp/B079K3CQJZ/ref=sr_1_4?ie=UTF8&qid=1548701485&sr=8-4&keywords=syringe+100ml">Click here</a> </td> 
   </tr>
   <tr>
-    <td>Motor Driver Chip</td>
+    <th>Motor Driver Chip</th>
     <td>Surface Mount L298P</td> 
     <td>4.62*</td> 
     <td>2</td> 
@@ -51,14 +51,14 @@ The following table represents the bill of materials for the project.
     <td> <a href="https://uk.rs-online.com/web/p/motor-driver-ics/7147715/">Click here</a> </td> 
   </tr>
   <tr>
-    <td>Weight Sensor Chip</td>
+    <th>Weight Sensor Chip</th>
     <td>HX711 chip and PNP transistor</td> 
     <td>8.99</td> 
     <td>1</td> 
     <td>8.99</td>
     <td> <a href="https://www.amazon.co.uk/Weight-Sensor-Weighing-Arduino-Raspberry-Black/dp/B07G25Y95L?th=1">Click here</a> </td>
   <tr>
-    <td>Diode</td>
+    <th>Diode</th>
     <td>Surface Mount 1N5819HW-7-F</td> 
     <td>0.278*</td> 
     <td>12</td> 
@@ -66,7 +66,7 @@ The following table represents the bill of materials for the project.
     <td> <a href="https://uk.rs-online.com/web/p/products/7082197?cm_mmc=UK-PPC-DS3A-_-google-_-3_Migrated_OldAccount_BMM-_-Migrated-_-%2B1n5819hw+%2B7+%2Bf&matchtype=b&aud-359023887599:kwd-319072713283&s_kwcid=AL!7457!3!246288739144!b!!g!!%2B1n5819hw%20%2B7%20%2Bf&gclid=CjwKCAjwkcblBRB_EiwAFmfyy05wK1VITlXWkIkNIJXPV9ybOtx8IJP3oUSnOoiNjYlnzJ-UCU9UHRoC4L8QAvD_BwE&gclsrc=aw.ds">Click here</a> </td> 
   </tr>
   <tr>
-    <td>Electrolytic Capacitor</td>
+    <th>Electrolytic Capacitor</th>
     <td>Surface Mount 1micro</td> 
     <td>0.224*</td> 
     <td>4</td> 
@@ -88,68 +88,68 @@ The following table represents the bill of materials for the project.
     <th>Link to Source</th>
   </tr>
   <tr>
-    <th>Raspberry Pi</th>
-    <th></th>
-    <th></th>
-    <th>1</th>
-    <th></th>
-    <th></th>
+    <td>Raspberry Pi</td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <th>Resistor</th>
-    <th>Surface Mount 10.0kOhm</th>
-    <th></th>
-    <th>2</th>
-    <th></th>
-    <th></th>
+    <td>Resistor</th>
+    <td>Surface Mount 10.0kOhm</th>
+    <td></td>
+    <td>2</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <th>Resistor</th>
-    <th>Surface Mount 8.2kOhm</th>
-    <th></th>
-    <th>1</th>
-    <th></th>
-    <th></th>
+    <td>Resistor</th>
+    <td>Surface Mount 8.2kOhm</th>
+    <td></td>
+    <td>1</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <th>Resistor</th>
     <th>Surface Mount 1.0kOhm</th>
-    <th></th>
-    <th>1</th>
-    <th></th>
-    <th></th>
+    <td></td>
+    <td>1</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <th>Capacitor</th>
     <th>Ceramic Surface Mount 100nanoFarad</th>
-    <th></th>
-    <th>5</th>
-    <th></th>
-    <th></th>
+    <td></td>
+    <td>5</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <th>Capacitor</th>
     <th>Ceramic Surface Mount 1microFarad</th>
-    <th></th>
-    <th>3</th>
-    <th></th>
-    <th></th>
+    <td></td>
+    <td>3</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <th>Connector</th>
-    <th>4-pin connector</th>
-    <th></th>
-    <th>1</th>
-    <th></th>
-    <th></th>
+    <td>Connector</td>
+    <td>4-pin connector</td>
+    <td></td>
+    <td>1</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <th>Connector</th>
-    <th>2-pin connector</th>
-    <th></th>
-    <th>2</th>
-    <th></th>
-    <th></th>
+    <td>Connector</td>
+    <td>2-pin connector</td>
+    <td></td>
+    <td>2</td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
