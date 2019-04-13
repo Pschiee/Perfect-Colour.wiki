@@ -11,7 +11,7 @@ The following table represents the bill of materials for the project.
     <th>Link to Source</th>
   </tr>
   <tr>
-    <td>Load Cell</td>
+    <th>Load Cell</th>
     <td>Implemented to measure dispensed paint (max 1kg)</td> 
     <td>5.99</td> 
     <td>1</td> 
@@ -97,7 +97,7 @@ The following table represents the bill of materials for the project.
   </tr>
   <tr>
     <td>Resistor</th>
-    <td>Surface Mount 10.0kOhm</th>
+    <td>Surface Mount 10.0kOhm</td>
     <td></td>
     <td>2</td>
     <td></td>
@@ -105,31 +105,31 @@ The following table represents the bill of materials for the project.
   </tr>
   <tr>
     <td>Resistor</th>
-    <td>Surface Mount 8.2kOhm</th>
+    <td>Surface Mount 8.2kOhm</td>
     <td></td>
     <td>1</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <th>Resistor</th>
-    <th>Surface Mount 1.0kOhm</th>
+    <td>Resistor</td>
+    <td>Surface Mount 1.0kOhm</td>
     <td></td>
     <td>1</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <th>Capacitor</th>
-    <th>Ceramic Surface Mount 100nanoFarad</th>
+    <td>Capacitor</td>
+    <td>Ceramic Surface Mount 100nanoFarad</td>
     <td></td>
     <td>5</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <th>Capacitor</th>
-    <th>Ceramic Surface Mount 1microFarad</th>
+    <td>Capacitor</td>
+    <td>Ceramic Surface Mount 1microFarad</td>
     <td></td>
     <td>3</td>
     <td></td>
