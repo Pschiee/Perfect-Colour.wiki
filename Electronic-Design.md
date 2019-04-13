@@ -10,12 +10,28 @@ The initial electronic design was driven by the current requirements of the proj
 
 ## 2. Prototypes
 
-Initially, it was considered that there should be a prototype schematic and PCB designed to accommodate for each electronic feature of the project (weight sensor, DC motor and stepper motor).
+Initially, it was considered that there should be a prototype schematic and PCB designed to accommodate for each electronic feature of the project (weight sensor, DC motor and stepper motor). This would allow the testing to be completed on each part and if there are any discrepancies these can be addressed for the final design.
+
+**Weight sensor**
+
+The electrical design of the weight sensor was determined by the chip chosen. This is HX711 as it is a precision 24-bit analogue-to-digital converter (ADC) and designed for precise measurements from a load cell. It has input Channels A and B from which only A will be used for this project. The operational supply voltage of 2.6-5.5V is suitable for supplying it straight for the 5V DC pin (pin number 2) from the Raspberry Pi.
+
+For the prototype, there are two 4-pin MOLEX connections used which will be connected to the Raspberry Pi and the load cell through jumper cables.
+
+(Reference: https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE )
+
+**DC motor**
+
+For the DC motor, there was no prototype schematic and PCB created as the one used for the stepper motor can be used for the initial testing. Both motors require identical chips (L298), however, the DC motor only requires a single H-bridge rectifier.
+
+**Stepper motor**
+
+decoupling capacitors
 
 
 ## 3. Final Design
 
-For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a hat)
+For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a shield). This would combine all designs previously used on one double-sided board. 
 
 
 
