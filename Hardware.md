@@ -147,7 +147,7 @@ It is important to note that the constructed result might be different depending
 
 
 ## 5. Manufactured Product
-The first image shows the aluminium parts of the manufactured product assembled (the skeleton,the carousel, the base wooden frame):
+The first image shows some aluminium parts of the manufactured product (the skeleton,the carousel and the motor) plus the base wooden frame:
 <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
 	 title="Manufactured Parts" width="320" height="400" ></a></p>
