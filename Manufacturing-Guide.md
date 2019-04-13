@@ -1,6 +1,11 @@
 In order to build this product both the electronics and the Mechanical components must be produced.
 
 ## Harware ## 
+Electronics:
+
+You will need a stepper motor, an actuator and a weight sensor.
+Details of the ones we used can be found in: 
+??????????
 
 You can follow the following steps:
 
@@ -18,6 +23,19 @@ https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
 
 6. Manufacture a plate to attach the actuator. If you will use a simple linear actuator to push the syringes down (the most economical choice) then manufacture an attacher with two sections: a horizontal plate with a hole in the center where the actuator's pusher will go through and 4 holes to attach it to the top table plate and two vertical plates to create a vertical corridor where the actuator can move up an down through, therefore pushing the syringes.
 
-7. Attach the main rod of the caroussel to the motor (which is already attached to the main structure) by using a shaft adapter. You can self manufacture this or buy an off-the-shelf one. Just use the dimensions of the motor and carousel rod.
+7. Attach the main rod of the carousel to the motor (which is already attached to the main structure) by using a shaft adapter. You can self manufacture this or buy an off-the-shelf one. Use the dimensions of the motor and carousel rod.
+
+8. Manufacture a base to support the table like structure. This consists of a frame with 4 holes to support the table legs. It can be done on any material strong enough to support the structure. We have manufactured it in wood.
+
+9. Manufacture a base to support the weight sensor and mixing palette. Additional space to store paints can be added.
+
+10. Attach the base to the actual structure.
+
+11. Make sure the cabling is not on the way of the spinning carousel and make sure you are leaving space to pass the cabling safely.
+
+12. The final structure should look something similar to:
+
+
 
 ## Software ##
+
