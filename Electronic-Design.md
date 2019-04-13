@@ -16,22 +16,31 @@ Initially, it was considered that there should be a prototype schematic and PCB 
 
 The electrical design of the weight sensor was determined by the chip chosen. This is HX711 as it is a precision 24-bit analogue-to-digital converter (ADC) and designed for precise measurements from a load cell. It has input Channels A and B from which only A will be used for this project. The operational supply voltage of 2.6-5.5V is suitable for supplying it straight for the 5V DC pin (pin number 2) from the Raspberry Pi.
 
-For the prototype, there are two 4-pin MOLEX connections used which will be connected to the Raspberry Pi and the load cell through jumper cables.
+For the prototype, there are two 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the load cell through jumper cables.
 
-(Reference: https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE )
+(References: https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE 
+and data sheet)
+
+**Stepper motor**
+
+The stepper motor selected for the project requires a 12V supply. The initial design is using a power supply for testing. However, the final design will implement batteries through which the motor will be driven. Therefore, the user would be able to operate the paint dispenser anywhere. The prototype electrical design implements through hole a motor driver chip L298 as it is available at the electronics store. It requires two H-bridges which would rectify the output signal by the motor. The design features two pairs of decoupling capacitors (one electrolytic and one ceramic in parallel connected to ground). These are used to reduce the noise/oscillations of the system. Moreover, there is a heat sink implemented due to the amount of heat dissipated by the motor driver during the operation of the stepper motor.
+
+All components used within the prototype design of the electrical circuit are through hole due to their cost and availability at the electronics store.
+For the prototype, there are two 2-pin and one 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the stepper motor through jumper cables.
+
+(References: https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8 )
 
 **DC motor**
 
 For the DC motor, there was no prototype schematic and PCB created as the one used for the stepper motor can be used for the initial testing. Both motors require identical chips (L298), however, the DC motor only requires a single H-bridge rectifier.
-
-**Stepper motor**
-
-decoupling capacitors
+Through testing this prototype design, it was found that it can operate at a maximum of 6V and a minimum of as little as 1-2V. Therefore, it was decided that for the final design it would be powered by the Raspberry Pi using the 5V pin supply (pin number 4).
 
 
 ## 3. Final Design
 
-For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a shield). This would combine all designs previously used on one double-sided board. 
+For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a shield). This would combine all designs previously used on one double-sided board.
+
+The main change in the designs is that all through hole components used from the electronics store have been replaced by a surface mount version which allows a double-sided board design that fits on top of the Raspberry Pi and has the same dimensions.
 
 
 
