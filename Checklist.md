@@ -46,6 +46,9 @@ This was set in order to have enough time to promote the product before the rele
 - Regular Updates on the Progress of the project:
 This was accomplished, and particularly good on Instagram, where you could not only make publications, but also post "stories" showing what is going on at that very moment.
 
+NOTE: A more detailed list of our deadlines can be seen in the Gantt Chart on the Project Management section of the wiki:
+https://github.com/Pschiee/Perfect-Colour/wiki/Project-Management
+
 **4. What is the sampling rate?**
 
 
