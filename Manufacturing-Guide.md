@@ -16,4 +16,8 @@ https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
 
 5. Manufacture a plate that will attach to the motor and also have extra holes that will help attach the motor to the main structure.
 
+6. Manufacture a plate to attach the actuator. If you will use a simple linear actuator to push the syringes down (the most economical choice) then manufacture an attacher with two sections: a horizontal plate with a hole in the center where the actuator's pusher will go through and 4 holes to attach it to the top table plate and two vertical plates to create a vertical corridor where the actuator can move up an down through, therefore pushing the syringes.
+
+7. Attach the main rod of the caroussel to the motor (which is already attached to the main structure) by using a shaft adapter. You can self manufacture this or buy an off-the-shelf one. Just use the dimensions of the motor and carousel rod.
+
 ## Software ##
