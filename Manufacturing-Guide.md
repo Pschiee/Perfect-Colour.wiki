@@ -35,6 +35,9 @@ https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
 
 12. The final structure should look something similar to:
 
+<p align="left">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Structure.jpg" 
+	 title="Wooden structure" width="270" height="270" ></a></p>
 
 
 ## Software ##
