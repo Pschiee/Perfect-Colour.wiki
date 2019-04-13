@@ -9,6 +9,7 @@ A User Stories Diagram was created before the design in order to see what we wan
 ## Gantt Chart ##
 An outline of the  deadlines assigned, the time assigned and the team member in charge can be seen on the figure below. However, for a higher quality version please open the Gantt Chart on Excel on the following link:
 
+https://github.com/Pschiee/Perfect-Colour/tree/master/Project%20Management
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Project%20Management/Gantt%20Chart%20Screen%20Shot%201.png" 
