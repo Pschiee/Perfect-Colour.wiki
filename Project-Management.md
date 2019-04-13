@@ -4,8 +4,15 @@ A User Stories Diagram was created before the design in order to see what we wan
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Epics%20and%20User%20Stories.jpg%20(1).jpg" 
-	 title="Silviya" width="1000" height="450" ></a></p>
+	 title="User Stories" width="1000" height="450" ></a></p>
 
+## Gantt Chart ##
+An outline of the  deadlines assigned, the time assigned and the team member in charge can be seen on the figure below. However, for a higher quality version please open the Gantt Chart on Excel on the following link:
+
+
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Project%20Management/Gantt%20Chart%20Screen%20Shot%201.png" 
+	 title="Gantt Chart" width="1000" height="450" ></a></p>
 
 ## Workload Division ##
 The team is composed of three members and different roles were assigned according to their strengths. However, in order to increase the overall project understanding of the team members and get the maximum benefit (learning-wise), it was decided that the roles would be flexible, and everyone would at least help out with everything.
