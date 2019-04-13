@@ -26,7 +26,7 @@ This goal was accomplished on time. This allowed plenty of time to manufacture a
 - PCB Final Design by end of March:
 This was again accomplished, with spare time before the deadline, so enough ime was allowed to mannufacture the PCB
 
-- PCB Manufactureand test by mid April: 
+- PCB Manufacture and test by mid April: 
 A final functioning model of the PCB was finished (manufactured and tested) by the 7th of April.
 
 - Initial components outsourced and ordered by the end of January:
