@@ -37,7 +37,7 @@ This wouldbe the code that would spin the motor to the correct positionings for 
 
 - Weight Sensor Code by ???:
 
-- Create email account for the Product by mid-january:
+- Create email account for the Product by 24th of January:
 This was done as it is an essential  in order to manage enquiries (if there were any) and create social media accounts.
 
 - Social Media Accounts created by end of January:
