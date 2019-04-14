@@ -18,7 +18,8 @@ The electrical design of the weight sensor was determined by the chip chosen. Th
 
 For the prototype, there are two 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the load cell through jumper cables.
 
-(References: https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE 
+(References: <a href="https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE">Loadcell sensor 24 bit ADC - HX711</a> 
+https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE 
 and data sheet)
 
 **Stepper motor**
