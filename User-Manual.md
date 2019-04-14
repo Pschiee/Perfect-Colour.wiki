@@ -1,14 +1,25 @@
 
+1. Open the Application. It will look like the following:
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%201.png" 
 	 title="Step 1" width="500" height="300" ></a></p>
 
+
+2. If you would like to choose a colour from the Colour Window please click Open Colour Window. Otherwise, skip to step 4.
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%201.png" 
+	 title="Step 2" width="500" height="300" ></a></p>
+
+
+
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%202.1.png" 
-	 title="Step 2" width="500" height="300" ></a></p>
+	 title="Step 3" width="500" height="300" ></a></p>
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
