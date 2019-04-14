@@ -5,7 +5,7 @@
 4. [Second Paint Test](#second-paint-test)
 
 
-**- First Acrylic Colour Test**
+## First Acrylic Colour Test
 
 This test was performed manually, so the paints were dispensed on to the palette manually, without the DC motor. The weights was calculated by the weight sensor. The objective of this test was to verify the mathematics we had derived for paint proportions with the 5 colours. We obtained a very similar colour, as you can see in the below image, which verified that our mathematics were correct. The accuracy would be improved with a better weight sensor, however, this is definitely a good beginning.
 
@@ -14,13 +14,13 @@ This test was performed manually, so the paints were dispensed on to the palette
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/First%20Paint%20Test.jpg" 
 	 title=" Acrylic Colour Test" width="500" height="500" ></a></p>
 
-**- First Water Test**
+## First Water Test
 <td> <a href="https://www.youtube.com/watch?v=QNqFCe46agE">Water Test 1</a> </td> 
 
 
 First test using the Perfect Colour Machine. Using water instead of paint. It was successful. Everything worked appropriately.
 
-**- First Paint Test**
+## First Paint Test
 <td> <a href="https://www.youtube.com/watch?v=BCwkkFHPxvM">Paint Test 1</a> </td> 
 
 
@@ -31,7 +31,7 @@ First test using paint. The code is working, paints are dispensed correctly. The
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Paint%20Test%201.jpg" 
 	 title=" Paint Test 1" width="350" height="500" ></a></p>
 
-**- Second Paint Test**
+## Second Paint Test
 <td> <a href="https://www.youtube.com/watch?v=BCwkkFHPxvM">Paint Test 2</a> </td> 
 
 Second and Final Test using Paint. Same as the previous test, the motors and sensors were working correctly. This time a picture of a real life colour was used.  Therefore, it could be compared to the real colour after, instead of to a colour in a screen. 
