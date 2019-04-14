@@ -35,7 +35,10 @@ You can follow the following steps:
 
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Structure.jpg" 
-	 title="Final structure" width="270" height="270" ></a></p>
+	 title="Final structure" width="300" height="300" ></a></p>
+<p align="left">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Product%20Collage.jpg" 
+	 title="Manufactured Final Product" width="300" height="300" ></a></p>
 
 13. Paint the machine for aesthetical purposes
 ## Software ##
