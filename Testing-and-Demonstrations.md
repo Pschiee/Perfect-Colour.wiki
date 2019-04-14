@@ -22,7 +22,7 @@ First test using paint. The code is working, paints are dispensed correctly. The
 <p align="left"> 
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Paint%20Test%201.jpg" 
-	 title=" Paint Test 1" width="500" height="500" ></a></p>
+	 title=" Paint Test 1" width="350" height="500" ></a></p>
 
 **- Second Paint Test**
 <td> <a href="https://www.youtube.com/watch?v=BCwkkFHPxvM">Paint Test 2</a> </td> 
