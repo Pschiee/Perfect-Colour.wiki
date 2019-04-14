@@ -1,18 +1,14 @@
- 
-## Contents
- **1. Requirements**
+ # Table of Contents
+1. [Requirements](#requirements)
+2. [Design Description](#design-description)
+3. [Parts](#parts)
+4. [Manufacturing](#manufacturing)
+5. [Preview](#preview)
+6. [Manufactured Product](#manufactured product)
 
- **2. Design Description**
 
- **2. Parts**
 
- **3. Manufacturing**
-
- **4. Preview**
- 
-**5. Manufactured Product**
-
-## 1. Requirements
+## Requirements
 
 The machine must fulfil the following mechanical requirements in order to be a competent product:
 
@@ -30,11 +26,11 @@ The machine must fulfil the following mechanical requirements in order to be a c
 
 - **Accuracy**: In order t mix the perfect colour, the paint proportions must be extremely accurate. Therefore, the weight sensor must be placed correctly under the mixing plate, to accurately sense the falling paint. In addition, there must be no leaking of extra paint.
 
- ##  2. Design Description
+ ##  Design Description
  
 The Perfect Colour Machine consists of a carousel that holds 5 syringes containing the CMYK(Cyan, Magenta, Yellow and Key) plus white colours.The carousel is suspended from a table-like structure and is spun by a motor which gets the correct syringe on top of the mixing plate. The paint is disposed onto a palette (or plate) thanks to the linear actuator, that pushes the syringes down. The palette sits on top of a weight sensor that ensures the paint proportions are accurate. Once the colour is chosen by the customer, the first colour is released until the wight sensor sends a "stop" signal. Then the carousel will rotate 72 degrees, making the next colour sit on top of the plate. Again, this colour will be released to the correct proportion, and the process will be repeated for the 5 colours.
  
- ## 3. Parts
+ ## Parts
 
  The main parts of the structure are summarised below:
 
@@ -121,7 +117,7 @@ All of the wooden structure assembled together can be seen on the picture below,
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Wooden%20Structure.jpg" 
 	 title="Wooden structure" width="270" height="270" ></a></p>
 
- ## 4. Manufacturing
+ ## Manufacturing
 
 Once the 3D design was completed, the manufacturing process was carried out. 
  
@@ -134,7 +130,7 @@ Unfortunately, the base structure had to be produced on a less durable material 
 After the parts were manufactured, they were spray painted on different colours in order to achieve a more appealing aesthetic.
 
  
- ## 4. Preview
+ ## Preview
 When built, the final design should look similar to the below picture: 
  <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Structure%20nice%20angle.JPG" 
@@ -145,7 +141,7 @@ It is important to note that the constructed result might be different depending
 
 **NOTE:** All the 3D solidworks models are available on the <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure">Structure</a> section of the Master branch.
 
-## 5. Manufactured Product
+## Manufactured Product
 The first image shows some aluminium parts of the manufactured product (the skeleton,the carousel and the motor) plus the base wooden frame:
 <p align="center">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Manufactured%20Structure%20Parts.jpg" 
