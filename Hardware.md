@@ -149,8 +149,8 @@ The first image shows some aluminium parts of the manufactured product (the skel
 
 The final product looked like this:
 <p align="center">
- <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Structure%201.jpg 
-	 title="Manufactured Final Product" width="300" height="420" ></a></p>
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Product%20Collage.jpg" 
+	 title="Manufactured Final Product" width="700" height="700" ></a></p>
 
 
  <p align="right">
