@@ -8,9 +8,8 @@ Details of the ones we used can be found in the <a href="https://www.adafruit.co
 
 You can follow the following steps:
 
-1. Obtain the 3D drawings of all the components on the following link:
+1. Obtain the 3D drawings of all the components on the <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure">Structure</a> section of our GitHub.
 
-https://github.com/Pschiee/Perfect-Colour/tree/master/Hardware/Structure
 
 2. Obtain 5 syringes for storing the paints. Make sure they can be closed so paint will not dry up.
 
