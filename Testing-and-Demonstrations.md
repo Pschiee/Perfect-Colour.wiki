@@ -20,7 +20,7 @@ This test was performed manually, so the paints were dispensed on to the palette
 
 First test using the Perfect Colour Machine. Using water instead of paint. It was successful. Everything worked appropriately.
 
-<a href="https://www.youtube.com/watch?v=QNqFCe46agE" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+<a href="https://www.youtube.com/watch?v=QNqFCe46agE" target="_blank"><img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Youtube%20Water%20Test.png" 
 alt="Water Test 1" width="240" height="180" border="10" /></a>
 
 ## First Paint Test
