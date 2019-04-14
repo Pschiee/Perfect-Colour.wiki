@@ -6,11 +6,15 @@ The wooden box and base could be produced in a more durable material that would 
 
 **- Upgrading the DC motor to a linear actuator:**
 
-Although a linear actuator was first considered, they were too expensive for the project budget. However, if a higher budget was available we would recommend the use of a linear actuator instead. It has several advantages, for example, it simplifies the mechanical design, so you do not have to make a  tube for the motor to travel through. They would have a longer pushing range, which would therefore allow you to use thinner syringes. This would decrease the diameter of the carousel, Therefore decreasing the size of the full structure, which would make the product more sellable. In addition, it might provide more control when dispensing the paint.
+Although a linear actuator was first considered, they were too expensive for the project budget. However, if a higher budget was available we would recommend the use of a linear actuator instead. It has several advantages, for example, it simplifies the mechanical design, so you do not have to make a  tube for the motor to travel through. They would have a longer pushing range, which would therefore allow you to use thinner syringes. This would decrease the diameter of the carousel, Therefore decreasing the size of the full structure, which would make the product more sellable. In addition, having thinner syringes would make the paint dispensing more controlled. Therefore, a higher accuracy could be obtained, as sometimes left-over paint falls onto the mix after the machine stops dispensing, which makes the proportions less accurate. A linear actuator might also provide more control when dispensing the paint.
 
 **- Smaller Syringes:**
 
-With an appropriate motor or actuator,  smaller syringes can be used, reducing the size of the overall structure.
+With an appropriate motor or actuator,  smaller syringes can be used, reducing the size of the overall structure and making paint dispensing more accurate.
+
+**- Bigger Pushing area:**
+
+The pusher on the DC motor is very thin, so it therefore displaces the carousel sometimes due to the curvature of the syringes. however, we fixed this by putting a bolt in the end to increase the surface area. Something even bigger could be put instead to make slippage even less probable. Alternatively, using syringes with a flat top would also fix this problem.
 
 **- Mixing surface:**
 
@@ -18,7 +22,7 @@ Depending on the amount of paint that the user would like to dispense, the mixin
 
 **- Accessibility of the mixing palette:**
 
-Although the mixing palette is perfectly accessible at the moment, it could be discussed that it could be more comfortable to insert and extract from the machine.
+Although the mixing palette is perfectly accessible at the moment, it could be discussed that it could be more comfortable to insert and extract from the bottom drawer of the machine. However, this has a draw back, which is that even though the palette would be more manoeuvrable, it would be farther away from the syringes. This would cause a delay in between the paint dispensing and the weight reading, which would then compromise the real-time efficiency.
 
 **- Better Quality Paints:**
 
