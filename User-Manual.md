@@ -1,3 +1,6 @@
+If you are having trouble using the Perfect Colour App there is a Help Button on the top left corner that can be clicked at any point.
+
+Alternatively, please follow the following steps to navigate through the Perfect Colour App:
 
 1. Open the Application. It will look like the following:
 
