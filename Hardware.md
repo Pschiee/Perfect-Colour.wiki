@@ -4,7 +4,7 @@
 3. [Parts](#parts)
 4. [Manufacturing](#manufacturing)
 5. [Preview](#preview)
-6. [Manufactured Product](#manufactured product)
+6. [Manufactured Product](#manufactured-product)
 
 
 
