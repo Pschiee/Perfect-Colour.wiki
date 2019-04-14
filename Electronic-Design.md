@@ -18,9 +18,7 @@ The electrical design of the weight sensor was determined by the chip chosen. Th
 
 For the prototype, there are two 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the load cell through jumper cables.
 
-(References: <a href="https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE">Loadcell sensor 24 bit ADC - HX711</a> 
-https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE 
-and data sheet)
+(References: <a href="https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE">Loadcell sensor 24 bit ADC - HX711</a> and data sheet)
 
 **Stepper motor**
 
@@ -29,7 +27,7 @@ The stepper motor selected for the project requires a 12V supply. The initial de
 All components used within the prototype design of the electrical circuit are through hole due to their cost and availability at the electronics store.
 For the prototype, there are five 2-pin and one 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the stepper motor through jumper cables.
 
-(References: https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8 )
+(References: <a href="https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8">Loadcell sensor 24 bit ADC - HX711</a>)
 
 **DC motor**
 
