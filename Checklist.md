@@ -105,7 +105,7 @@ fun posts were done to, to give a friendly image and entertain the audience. On 
 
 The final product was released with proper pictures and videos demonstrating that the product works.
 
-The team focused mainly on promotion through Instagram, as this is the most used social media by our target audience (young artists). In addition, it has the feature of being able to share stories, which connects you further with the followers. The objective on Instagram was to obtain at least 50 followers coming from preferably artistic or technological backgrounds. This was achieved. Additionally, we aimed to engage the audience and get them to comment and share our posts, which happened in several occasions (some examples are shown in the picture bellow. Therefore, the social media campaign was deemed to be successful. Nevertheless, all social networks were used and promoted.
+The team focused mainly on promotion through <a href="https://www.instagram.com/perfect_colour_paint/">Instagram</a>, as this is the most used social media by our target audience (young artists). In addition, it has the feature of being able to share stories, which connects you further with the followers. The objective on Instagram was to obtain at least 50 followers coming from preferably artistic or technological backgrounds. This was achieved. Additionally, we aimed to engage the audience and get them to comment and share our posts, which happened in several occasions (some examples are shown in the picture bellow. Therefore, the social media campaign was deemed to be successful. Nevertheless, all social networks were used and promoted.
 
 <p align="left">
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Instagram%20Comments%20Perfect%20Colour.jpg" 
