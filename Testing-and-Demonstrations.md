@@ -1,3 +1,11 @@
+# Table of Contents
+1. [First Acrylic Colour Test](#first-acrylic-colour-test)
+2. [Using the application](#using-the-application)
+3. [Demonstrartion](#demonstration)
+4. [FAQs](#faqs)
+5. [Further Information](#further-information)
+6. [Credits](#credits)
+
 **- First Acrylic Colour Test**
 
 This test was performed manually, so the paints were dispensed on to the palette manually, without the DC motor. The weights was calculated by the weight sensor. The objective of this test was to verify the mathematics we had derived for paint proportions with the 5 colours. We obtained a very similar colour, as you can see in the below image, which verified that our mathematics were correct. The accuracy would be improved with a better weight sensor, however, this is definitely a good beginning.
