@@ -16,7 +16,7 @@ With an appropriate motor or actuator,  smaller syringes can be used, reducing t
 
 Depending on the amount of paint that the user would like to dispense, the mixing surface can be made bigger. Additionally, the product could come with several mixing palettes so the user can produce several colours and use them simultaneously, without the need to clean.
 
-**- Accessibility of the mixing palette: **
+**- Accessibility of the mixing palette:**
 
 Although the mixing palette is perfectly accessible at the moment, it could be discussed that it could be more comfortable to insert and extract from the machine.
 
