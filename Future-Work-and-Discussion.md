@@ -1,6 +1,6 @@
 Despite this design makes a full working product, there are several things that could be improved in the future:
 
-** - More durable materials: **
+**- More durable materials: **
 
 The wooden box and base could be produced in a more durable material that would be more adequate for selling. This could be done with a higher budget.
 
@@ -8,19 +8,19 @@ The wooden box and base could be produced in a more durable material that would 
 
 Although a linear actuator was first considered, they were too expensive for the project budget. However, if a higher budget was available we would recommend the use of a linear actuator instead. It has several advantages, for example, it simplifies the mechanical design, so you do not have to make a  tube for the motor to travel through. They would have a longer pushing range, which would therefore allow you to use thinner syringes. This would decrease the diameter of the carousel, Therefore decreasing the size of the full structure, which would make the product more sellable. In addition, it might provide more control when dispensing the paint.
 
-** - Smaller Syringes:**
+**- Smaller Syringes:**
 
 With an appropriate motor or actuator,  smaller syringes can be used, reducing the size of the overall structure.
 
-** - Mixing surface:**
+**- Mixing surface:**
 
 Depending on the amount of paint that the user would like to dispense, the mixing surface can be made bigger. Additionally, the product could come with several mixing palettes so the user can produce several colours and use them simultaneously, without the need to clean.
 
-** - Accessibility of the mixing palette: **
+**- Accessibility of the mixing palette: **
 
 Although the mixing palette is perfectly accessible at the moment, it could be discussed that it could be more comfortable to insert and extract from the machine.
 
-** - Better Quality Paints:**
+**- Better Quality Paints:**
 
 Again, due to budget restrictions, the paints used were not the best quality and therefore do not have the best mixing qualities.We recommend te use of better acrylics in order to get a more accurate colour.
 The paints we used to test the machine were Amsterdam Acrylics and can be seen  <a href="https://www.amazon.co.uk/Amsterdam-Acrylics-Standard-Primary-5X120ml/dp/B00GNXS4G0/ref=asc_df_B00GNXS4G0/?tag=googshopuk-21&linkCode=df0&hvadid=266255953593&hvpos=1o1&hvnetw=g&hvrand=12416093848417579741&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046941&hvtargid=aud-545671390501:pla-300373849085&psc=1">here</a>.
