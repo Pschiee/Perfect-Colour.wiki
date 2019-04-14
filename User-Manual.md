@@ -64,13 +64,16 @@ If you have already selected a colour please skip to step 7.
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%207.jpeg" 
 	 title="Step 6" width="500" height="300" ></a></p>
 
-8. If you would like to refill any syringes, or clean any, please press "".
+8. If you would like to refill any syringes, or clean any, please press "Clean/refill syringes".
 
 <a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%208.jpg" 
 	 title="Step 8.1" width="500" height="300" ></a></p>
-Then press the colour you would like to extract and press
+
+Then press the colour you would like to extract and press "Mix". The carousel will then rotate to bring that syringe to the opening so you can extract it.
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%206.png" 
 	 title="Step 8.2" width="500" height="300" ></a></p>
+
+Once you are done and the syringe is back to its corresponding hole, please press "Finish cleaning".
