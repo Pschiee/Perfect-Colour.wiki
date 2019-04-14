@@ -1,3 +1,12 @@
+# Table of Contents
+1. [Requirements](#requirements)
+2. [Using the application](#using-the-application)
+3. [Demonstrartion](#demonstration)
+4. [FAQs](#faqs)
+5. [Further Information](#further-information)
+6. [Credits](#credits)
+
+
 ## 1. Requirements
 
 The initial electronic design was driven by the current requirements of the project. The features below were deemed the optimal for the purpose of the project:
