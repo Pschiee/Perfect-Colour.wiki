@@ -4,8 +4,7 @@ In order to build this product both the electronics and the Mechanical component
 Electronics:
 
 You will need a stepper motor, a DC motor and a weight sensor.
-Details of the ones we used can be found in: 
-??????????
+Details of the ones we used can be found in the <a href="https://www.adafruit.com/product/324?fbclid=IwAR3GwR4CQhVdYhT3cZNFeTGE3RfaLe5iUnt9qwcEn3wMOsOKjHMkQ6G65Xg">Bill of Materials</a>. 
 
 You can follow the following steps:
 
