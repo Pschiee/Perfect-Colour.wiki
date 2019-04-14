@@ -1,10 +1,9 @@
 # Table of Contents
 1. [First Acrylic Colour Test](#first-acrylic-colour-test)
-2. [Using the application](#using-the-application)
-3. [Demonstrartion](#demonstration)
-4. [FAQs](#faqs)
-5. [Further Information](#further-information)
-6. [Credits](#credits)
+2. [First Water Test](#first-water-test)
+3. [First Paint Test](#first-paint-test)
+4. [Second Paint Test](#second-paint-test)
+
 
 **- First Acrylic Colour Test**
 
