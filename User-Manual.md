@@ -42,16 +42,26 @@ Your selected colour will now appear on the top right of the window.
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%205.1.png" 
 	 title="Step 4" width="500" height="300" ></a></p>
 
+5. If you want to select a colour form a picture instead then click "Browse" on the main menu and select the photo you want.
+If you have already selected a colour please skip to step 7.
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%205.2.jpg" 
+	 title="Step 5.1" width="500" height="300" ></a></p>
+
+6. Use the mouse to click on the colour you want (by selecting the specific pixel). Once you found that colour, please click "confirm".
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%204.png" 
-	 title="Step 5" width="500" height="300" ></a></p>
+	 title="Step 5.2" width="500" height="300" ></a></p>
 
+7. The colour you have selected appears on the top right of the window. If you would like to clear back to the default colour (white) in the app or choose a different colour please press "clear". If this is the colour you want to produce press "Mix".
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
-	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%205.png" 
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%207.jpeg" 
 	 title="Step 6" width="500" height="300" ></a></p>
 
 
