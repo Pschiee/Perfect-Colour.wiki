@@ -14,17 +14,25 @@
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%202.2.jpg" 
 	 title="Step 2" width="500" height="300" ></a></p>
 
-3.
+3. A pop up window with colours will open. You can choose one of those colours.
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%202.1.png" 
-	 title="Step 3" width="500" height="300" ></a></p>
+	 title="Step 3.1" width="500" height="300" ></a></p>
+
+However, if you want to choose a different colour you can click on the "+" sign.
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%203.2.jpg" 
+	 title="Step 3.2" width="500" height="300" ></a></p>
+
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%204.1.png" 
-	 title="Step 3" width="500" height="300" ></a></p>
+	 title="Step 4" width="500" height="300" ></a></p>
 
 
 
