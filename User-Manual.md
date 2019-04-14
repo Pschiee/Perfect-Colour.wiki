@@ -66,6 +66,7 @@ If you have already selected a colour please skip to step 7.
 
 8. If you would like to refill any syringes, or clean any, please press "Clean/refill syringes".
 
+<p align="center">
 <a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%208.jpg" 
 	 title="Step 8.1" width="500" height="300" ></a></p>
