@@ -1,1 +1,41 @@
--
+
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%201.png" 
+	 title="Step 1" width="500" height="300" ></a></p>
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%202.1.png" 
+	 title="Step 2" width="500" height="300" ></a></p>
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%204.1.png" 
+	 title="Step 3" width="500" height="300" ></a></p>
+
+
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%205.1.png" 
+	 title="Step 4" width="500" height="300" ></a></p>
+
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%204.png" 
+	 title="Step 5" width="500" height="300" ></a></p>
+
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%205.png" 
+	 title="Step 6" width="500" height="300" ></a></p>
+
+
+<p align="center">
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%206.png" 
+	 title="Step 7" width="500" height="300" ></a></p>
