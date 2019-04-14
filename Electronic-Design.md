@@ -27,7 +27,7 @@ The stepper motor selected for the project requires a 12V supply. The initial de
 All components used within the prototype design of the electrical circuit are through hole due to their cost and availability at the electronics store.
 For the prototype, there are five 2-pin and one 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the stepper motor through jumper cables.
 
-(References: <a href="https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8">Loadcell sensor 24 bit ADC - HX711</a>)
+(References: <a href="https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8">Dual Full-bridge Driver</a>)
 
 **DC motor**
 
@@ -49,7 +49,7 @@ The first version of the PCB...
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PCB%20Draft.jpg" 
 	 title="PCB Draft" width="600" height="350" ></a></p>
 
-Chnages...? (Silviya)
+
 **- Final Design:**
 
 The final design can be seen on the following images: 
