@@ -1,13 +1,13 @@
 # Table of Contents
 1. [Requirements](#requirements)
-2. [Using the application](#using-the-application)
-3. [Demonstrartion](#demonstration)
-4. [FAQs](#faqs)
-5. [Further Information](#further-information)
-6. [Credits](#credits)
+2. [Prototypes](#prototypes)
+3. [Final Design](#final-design)
+4. [Schematics](#schematics)
+5. [PCB Designs](#pcb-designs)
+6. [Manufactured Design](#manufactured-design)
 
 
-## 1. Requirements
+## Requirements
 
 The initial electronic design was driven by the current requirements of the project. The features below were deemed the optimal for the purpose of the project:
 
@@ -17,7 +17,7 @@ The initial electronic design was driven by the current requirements of the proj
 
 - **Stepper motor:** this will be used to spin the carousel with the syringes (containing different colours of paint) so that the paint can be dispensed in a single container. The five syringes in the design are placed on a circular plate with equal distances between them, i.e. the angle between the centre lines of each two neighbouring syringes is 72 degrees. The stepper motor selected for the project has steps of 1.8 degrees which allow it to rotate and stop at the right positions to dispense each colour.
 
-## 2. Prototypes
+## Prototypes
 
 Initially, it was considered that there should be a prototype schematic and PCB designed to accommodate for each electronic feature of the project (weight sensor, DC motor and stepper motor). This would allow the testing to be completed on each part and if there are any discrepancies these can be addressed for the final design.
 
@@ -50,20 +50,20 @@ The schematic prototype created for the stepper and DC motor can be found <a hre
 
 The PCB prototype designs are available <a href=""> HERE </a> for the weight sensor and <a href=""> HERE </a> for the stepper/DC motor.
 
-## 3. Final Design
+## Final Design
 
 For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a shield). This would combine all designs previously used on one double-sided board.
 
 The main change in the designs is that all through hole components used from the electronics store have been replaced by a surface mount version which allows a double-sided board design that fits on top of the Raspberry Pi and has the same dimensions.
 
-## 4. Schematics
+## Schematics
 
 
-## 5. PCB Designs
+## PCB Designs
 
 
 
-## 6. Manufactured Design
+## Manufactured Design
 
 The final PCB manufactured can be seen on the following images:
 
