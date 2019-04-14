@@ -17,5 +17,4 @@ Although the mixing palette is perfectly accessible at the moment, it could be d
 
 - Better Quality Paints:
 Again, due to budget restrictions, the paints used were not the best quality and therefore do not have the best mixing qualities.We recommend te use of better acrylics in order to get a more accurate colour.
-The paints we used to test the machine were Amsterdam Acrylics and can be seen here.
-<td> <a href="https://www.amazon.co.uk/Amsterdam-Acrylics-Standard-Primary-5X120ml/dp/B00GNXS4G0/ref=asc_df_B00GNXS4G0/?tag=googshopuk-21&linkCode=df0&hvadid=266255953593&hvpos=1o1&hvnetw=g&hvrand=12416093848417579741&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046941&hvtargid=aud-545671390501:pla-300373849085&psc=1">here</a> </td> 
+The paints we used to test the machine were Amsterdam Acrylics and can be seen <td> <a href="https://www.amazon.co.uk/Amsterdam-Acrylics-Standard-Primary-5X120ml/dp/B00GNXS4G0/ref=asc_df_B00GNXS4G0/?tag=googshopuk-21&linkCode=df0&hvadid=266255953593&hvpos=1o1&hvnetw=g&hvrand=12416093848417579741&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046941&hvtargid=aud-545671390501:pla-300373849085&psc=1">here</a> </td> 
