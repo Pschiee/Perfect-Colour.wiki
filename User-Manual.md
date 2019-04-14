@@ -11,10 +11,10 @@
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
-	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%201.png" 
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%202.2.jpg" 
 	 title="Step 2" width="500" height="300" ></a></p>
 
-
+3.
 
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
