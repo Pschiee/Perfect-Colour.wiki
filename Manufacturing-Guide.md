@@ -3,7 +3,7 @@ In order to build this product both the electronics and the Mechanical component
 ## Hardware ## 
 Electronics:
 
-You will need a stepper motor, an actuator and a weight sensor.
+You will need a stepper motor, a DC motor and a weight sensor.
 Details of the ones we used can be found in: 
 ??????????
 
