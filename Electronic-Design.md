@@ -34,6 +34,12 @@ For the prototype, there are five 2-pin and one 4-pin MOLEX connectors used whic
 For the DC motor, there was no prototype schematic and PCB created as the one used for the stepper motor can be used for the initial testing. Both motors require identical chips (L298), however, the DC motor only requires a single H-bridge rectifier.
 Through testing this prototype design, it was found that it can operate at a maximum of 6V and a minimum of as little as 1-2V. Therefore, it was decided that for the final design it would be powered by the Raspberry Pi using the 5V pin supply (pin number 4).
 
+**Schematics and PCB Prototypes**
+
+The schematic prototype created for the weight sensor can be found <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/Schematics/Weight_Sensor_Prototype"> HERE </a>.
+The schematic prototype created for the stepper and DC motor can be found <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/Schematics/Stepper_Motor_Prototype"> HERE </a>.
+
+The PCB prototype designs are available <a href=""> HERE </a> for the weight sensor and <a href=""> HERE </a> for the stepper/DC motor.
 
 ## 3. Final Design
 
@@ -47,15 +53,16 @@ The main change in the designs is that all through hole components used from the
 ## 5. PCB Designs
 
 
+
 ## 6. Manufactured Design
 
-The final design can be seen on the following images: 
+The final PCB manufactured can be seen on the following images:
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/PCB_Design/PCB_Photos/Pi_Shield/Pi_Shield_on_Pi.jpg" 
-	 title="PCB Final Design 1" width="500" height="350" ></a></p>
+	 title="PCB Final Design 1" width="600" height="450" ></a></p>
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/PCB_Design/PCB_Photos/Pi_Shield/Pi_Shield_Bottom_Side.jpg" 
-	 title="PCB Final Design 1" width="600" height="350" ></a></p>
+	 title="PCB Final Design 1" width="600" height="450" ></a></p>
 
