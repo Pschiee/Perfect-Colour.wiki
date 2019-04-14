@@ -1,5 +1,10 @@
 **- First Acrylic Colour Test**
+This test was performed manually, so the paints were dispensed on to the palette manually, without the DC motor. The weights was calculated by the weight sensor. The objective of this test was to verify the mathematics we had derived for paint proportions with the 5 colours. We obtained a very similar colour, as you can see in the below image, which verified that our mathematics were correct. The accuracy would be improved with a better weight sensor, however, this is definitely a good beginning.
 
+<p align="left"> 
+	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/First%20Paint%20Test.jpg" 
+	 title=" Acrylic Colour Test" width="500" height="500" ></a></p>
 
 **- First Water Test**
 <td> <a href="https://www.youtube.com/watch?v=QNqFCe46agE">Water Test 1</a> </td> 
