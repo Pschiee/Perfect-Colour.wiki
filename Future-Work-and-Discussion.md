@@ -6,7 +6,7 @@ The wooden box and base could be produced in a more durable material that would 
 - Upgrading the DC motor to a linear actuator:
 Although a linear actuator was first considered, they were too expensive for the project budget. However, if a higher budget was available we would recommend the use of a linear actuator instead. It has several advantages, for example, it simplifies the mechanical design, so you do not have to make a  tube for the motor to travel through. They would have a longer pushing range, which would therefore allow you to use thinner syringes. This would decrease the diameter of the carousel, Therefore decreasing the size of the full structure, which would make the product more sellable. In addition, it might provide more control when dispensing the paint.
 
--Smaller Syringes:
+- Smaller Syringes:
 With an appropriate motor or actuator,  smaller syringes can be used, reducing the size of the overall structure.
 
 - Mixing surface:
@@ -14,3 +14,7 @@ Depending on the amount of paint that the user would like to dispense, the mixin
 
 - Accessibility of the mixing palette: 
 Although the mixing palette is perfectly accessible at the moment, it could be discussed that it could be more comfortable to insert and extract from the machine.
+
+- Better Quality Paints:
+Again, due to budget restrictions, the paints used were not the best quality and therefore do not have the best mixing qualities.We recommend te use of better acrylics in order to get a more accurate colour.
+The paints we used to test the machine were Amsterdam Acrylics and can be seen here.
