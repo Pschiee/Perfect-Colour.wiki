@@ -41,29 +41,21 @@ For the final design, it was decided that a PCB should be designed to fit on top
 
 The main change in the designs is that all through hole components used from the electronics store have been replaced by a surface mount version which allows a double-sided board design that fits on top of the Raspberry Pi and has the same dimensions.
 
+## 4. Schematics
 
 
-**- First Prototype:**
-The first version of the PCB...
-<p align="left">
-	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PCB%20Draft.jpg" 
-	 title="PCB Draft" width="600" height="350" ></a></p>
+## 5. PCB Designs
 
 
-**- Final Design:**
+## 6. Manufactured Design
 
 The final design can be seen on the following images: 
 
 <p align="left">
-	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PCB%20Final%20Design%201.jpg" 
+	<img src="Documentation/PCB_Design/PCB_Photos/Pi_Shield/Pi_Shield_on_Pi.jpg" 
 	 title="PCB Final Design 1" width="500" height="350" ></a></p>
 
 <p align="left">
-	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PCB%20Final%20Design%202.jpg" 
+	<img src="Documentation/PCB_Design/PCB_Photos/Pi_Shield/Pi_Shield_Bottom_Side.jpg" 
 	 title="PCB Final Design 1" width="600" height="350" ></a></p>
 
-Once manufactured, it looked like the following:
-
-<p align="left">
-	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Final%20PCB%20Manufactured%201.jpg" 
-	 title="PCB Final Design 1" width="350" height="350" ></a></p>
