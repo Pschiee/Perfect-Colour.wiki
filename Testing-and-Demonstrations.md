@@ -23,7 +23,6 @@ First test using the Perfect Colour Machine. Using water instead of paint. It wa
 alt="Water Test 1" width="340" height="300" border="10" /></a>
 
 ## First Paint Test
-<td> <a href="https://www.youtube.com/watch?v=BCwkkFHPxvM">Paint Test 1</a> </td> 
 
 
 First test using paint. The code is working, paints are dispensed correctly. The weight sensor measures the weight of paint accurately and the real time application works. The problem is that paint dripped out of the Magenta beyond the stop point. This can only be fixed by using a smaller syringe, which is not possible with our DC Motor at this stage. In addition, a more accurate weight sensor would give a more accurate colour. The final factor to take into account is that the colour displayed on the screen is not the real colour you want to obtain, as that is the screen display of the real colour therefore the next test should be done by taking a picture of a real life colour, so a better comparison can be done after.
@@ -31,16 +30,18 @@ First test using paint. The code is working, paints are dispensed correctly. The
 <a href="https://www.youtube.com/watch?v=BCwkkFHPxvM" target="_blank"><img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Youtube%20Paint%20Test.png" 
 alt="Water Test 1" width="340" height="300" border="10" /></a>
 <p align="left"> 
+
+As you can see in the above video, the result was the following:
 	
 <a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Paint%20Test%201.jpg" 
-	 title=" Paint Test 1" width="350" height="500" ></a></p>
+	 title=" Paint Test 1" width="300" height="400" ></a></p>
 
 ## Second Paint Test
-<td> <a href="https://www.youtube.com/watch?v=BCwkkFHPxvM">Paint Test 2</a> </td> 
 
 Second and Final Test using Paint. Same as the previous test, the motors and sensors were working correctly. This time a picture of a real life colour was used.  Therefore, it could be compared to the real colour after, instead of to a colour in a screen. 
 
 The colour obtained was quite accurate. This test demonstrates that the machine works.
 
-
+<a href="https://www.youtube.com/watch?v=BCwkkFHPxvM" target="_blank"><img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Youtube%20Water%20Test.png" 
+alt="Paint Test 2" width="340" height="300" border="10" /></a>
