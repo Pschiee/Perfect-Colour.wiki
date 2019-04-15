@@ -35,7 +35,7 @@ The class `HX711` has 3 methods. This first method is ` weight::init` which init
 
 The final method is `weight::getWeight()` which is used to return the current weight. This method also utilises checks to ensure that the values are accurate. Firstly, it compares the difference between the current weight and the previous weight. During any normal usage of the system, the change of weight between samples will not be greater than 2 grams and so any value greater than this is assumed to be incorrect. All of the correct values are then passed into a running average where the average of 5 samples is taken and then returned.
 
-##Threading
+## Threading
 
 A thread is required whilst sampling and comparing the weight sensor output to the desired amount of paint as without it, the main GUI will crash. This thread is achieved using a C++ thread library developed by Bernd Porr (see below). A separate thread is created for each paint colour. When a thread is created (for example `myThread dispense_white(white,maximum);`), the amount of the colour wanted in grams and the maximum expected weight used in determining if the initial value is incorrect are input. Once initialised, the desired colour thread can be ran which will dispense the paint by controlling the dc motor and measuring the output weight and then rotate the stepper motor to the next location.
 
