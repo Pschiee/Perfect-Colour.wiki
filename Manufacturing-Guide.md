@@ -40,4 +40,8 @@ You can follow the following steps:
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Product%20Collage.jpg" 
 	 title="Manufactured Final Product" width="300" height="300" ></a></p>
 
-13. Paint the machine for aesthetical purposes
+13. Paint the machine for aesthetic purposes and varnish the wood
+
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
