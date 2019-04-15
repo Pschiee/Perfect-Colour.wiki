@@ -21,7 +21,7 @@ Initially, it was considered that there should be a prototype schematic and PCB 
 
 **Weight sensor**
 
-The electrical design of the weight sensor was determined by the chip chosen. This is HX711 as it is a precision 24-bit analogue-to-digital converter (ADC) and designed for precise measurements from a load cell. It has input Channels A and B from which only A will be used for this project. The operational supply voltage of 2.6-5.5V is suitable for supplying it straight for the 5V DC pin (pin number 2) from the Raspberry Pi.
+The electrical design of the weight sensor was determined by the chip chosen. This is HX711 as it is a precision 24-bit analogue-to-digital converter (ADC) and designed for precise measurements from a load cell. It has input Channels A and B from which only A will be used for this project. The operational supply voltage of 2.6-5.5V can be supplied by the 5V DC pin (pin number 2) from the Raspberry Pi.
 
 For the prototype, there are two 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the load cell through jumper cables.
 
@@ -35,7 +35,7 @@ The weight sensor used for the design is shown on the figure below:
 
 **Stepper motor**
 
-The stepper motor selected for the project requires a 12V supply. The initial design is using a power supply for testing. However, the final design will implement batteries through which the motor will be driven. Therefore, the user would be able to operate the paint dispenser anywhere. The prototype electrical design implements through hole a motor driver chip L298 as it is available at the electronics store. It requires two H-bridges which would rectify the output signal by the motor. The design features two pairs of decoupling capacitors (one electrolytic and one ceramic in parallel connected to ground). These are used to reduce the noise/oscillations of the system. Moreover, there is a heat sink implemented due to the amount of heat dissipated by the motor driver during the operation of the stepper motor.
+The stepper motor selected for the project requires a 12V supply. The initial design is using a power supply for testing. However, the final design will implement batteries through which the motor will be driven. Therefore, the user would be able to operate the paint dispenser anywhere. The prototype electrical design implements a through hole L298 motor driver chip as it is available at the electronics store. It requires two H-bridge diode rectifiers for the output signal to drive the motor. The design features two pairs of decoupling capacitors (one electrolytic and one ceramic in parallel connected to ground). These are used to reduce the background noise/white noise (50Hz) of the system. Moreover, there is a heat sink implemented due to the amount of heat dissipated by the motor driver during the operation of the stepper motor.
 
 All components used within the prototype design of the electrical circuit are through hole due to their cost and availability at the electronics store.
 For the prototype, there are five 2-pin and one 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the stepper motor through jumper cables.
@@ -50,7 +50,7 @@ The stepper motor selested for the project can be seen below:
 
 **DC motor**
 
-For the DC motor, there was no prototype schematic and PCB created as the one used for the stepper motor can be used for the initial testing. Both motors require identical chips (L298), however, the DC motor only requires a single H-bridge rectifier.
+For the DC motor, there was no prototype schematic and PCB created as the one used for the stepper motor could be used for the initial testing. Both motors require identical chips (L298), however, the DC motor only requires a single H-bridge rectifier.
 Through testing this prototype design, it was found that it can operate at a maximum of 6V and a minimum of as little as 1-2V. Therefore, it was decided that for the final design it would be powered by the Raspberry Pi using the 5V pin supply (pin number 4).
 
 The DC motor selected for the project can be seen below:
@@ -74,7 +74,7 @@ The figures <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Docum
 
 For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a shield). This would combine all designs previously used on one double-sided board. The schematic created is available <a href="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/Schematics/PDF_Schematics/Pi_PCB_Final.pdf"> HERE</a>.
 
-The main change in the designs is that all through hole components used from the electronics store have been replaced by a surface mount version which allows a double-sided board design that fits on top of the Raspberry Pi and has the same dimensions.
+The main change in the design is that all through hole components used from the electronics store have been replaced by a surface mount version which allows a double-sided board to be designed that fits on top of the Raspberry Pi with identical dimensions.
 
 The final PCB design is shown on the figure below:
 
