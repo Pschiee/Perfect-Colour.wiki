@@ -31,6 +31,10 @@ The paints we used to test the machine were Amsterdam Acrylics and can be seen  
 
 It is important to note that the results obtained were measured with respect to the paints we have used. However, different paints will give different results, as the CMYK colours will not be the exact same. A suggested future improvement for the app is to include a calibration option for the paints used.
 
+- White balancing:
+
+With the application at the moment, the user will obtain the colour they are seeing at the exact moment they take the picture. This might not be the true colour if the lighting is not neutral white, for example, yellow lighting will distort the original colour. This application is useful to paint the colours you see, if however, what the user wants to obtain is the real colour, independently of the lighting it was taken in, the a white balance settings option should be obtained. This would complicate the application, as it would have to include more complex image processig. However, it could be an additional feature in the future.
+
  <p align="right">
  <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
 	 title="Perfect Colour" width="70" height="70" ></a></p>
