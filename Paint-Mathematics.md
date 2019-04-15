@@ -5,27 +5,27 @@ When a user chooses a colour in the PC Application, you can obtain the RGB (Red,
 Therefore, we must transform RGB values into CMYK. This is a simple conversion, as CMY are the complimentary colour of RGB respectively. Therefore, if both RGB and CMYK values are int he range of [0:255] then we can us ethe following formulas:
 
 
-R' = R/255
+**R' = R/255**
 
-G' = G/255
+**G' = G/255**
 
-B' = B/255
+**B' = B/255**
 
 The black key (K) colour is calculated from the red (R'), green (G') and blue (B') colours:
 
-K = 1-max(R', G', B')
+**K = 1-max(R', G', B')**
 
 The cyan colour (C) is calculated from the red (R') and black (K) colours:
 
-C = (1-R'-K) / (1-K)
+**C = (1-R'-K) / (1-K)**
 
 The magenta colour (M) is calculated from the green (G') and black (K) colours:
 
-M = (1-G'-K) / (1-K)
+**M = (1-G'-K) / (1-K)**
 
 The yellow colour (Y) is calculated from the blue (B') and black (K) colours:
 
-Y = (1-B'-K) / (1-K)
+**Y = (1-B'-K) / (1-K)**
 
  However white is also necessary. The use of white can best be explained with an **example**:
 
