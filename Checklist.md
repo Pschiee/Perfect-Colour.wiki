@@ -89,6 +89,7 @@ When the GUI commands the motor to rotate, there is minimum delay. A full rotati
 
 **12. How many threads are needed and/or how can the load be distributed to allow a responsive application?**
 
+One thread is needed whilst measuring the weight through the weight sensor. For more details see the <a href="https://github.com/Pschiee/Perfect-Colour/wiki/Software">Software Wiki page</a>.
 
 **13. How to implement the GUI? Permitted refresh rate and latency resulted from it.**
 
@@ -108,12 +109,16 @@ The hardware and software's development was started as early as January. From th
 
 **17. Which version control software is used? How are releases / milestones done and numbered?**
 
+The version control software used for the Perfect Colour project is github.
+
+The releases have been pre-release versios are lower than 1 (0.1 and 0.2) and post-release versions are higher than 1.
+
+On the Github, there were four main milestones opened. These were directly connected to the four main aspects of the project: mechanical hardware, electronic hardware, software and GUI development. Tese were then used to link issues to and track the progress of each project aspect. 
 
 **18. What is the release strategy / publication / publicity?**
 **How is that measured and deemed to be successful?**
 
-The product was publicised from January on all the social media platforms. The target was to obtain followers that would be potential costumers (artists). Therefore, several art pages were followed and a network with several artists was created. The publicity was done through several posts anticipating the release of the project (including a countdown on Instagram) and updating on the progress of the design and manufacturing process. In addition, some 
-fun posts were done to, to give a friendly image and entertain the audience. On the final two weeks before the release, the social media posts were increased, to give the audience a more constant reminder of what is coming.
+The product was publicised from January on all the social media platforms. The target was to obtain followers that would be potential costumers (artists). Therefore, several art pages were followed and a network with several artists was created. The publicity was done through several posts anticipating the release of the project (including a countdown on Instagram) and updating on the progress of the design and manufacturing process. In addition, some fun posts were done to, to give a friendly image and entertain the audience. On the final two weeks before the release, the social media posts were increased, to give the audience a more constant reminder of what is coming.
 
 The final product was released with proper pictures and videos demonstrating that the product works.
 
