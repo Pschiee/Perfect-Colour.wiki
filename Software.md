@@ -6,6 +6,7 @@
 5. [Threading](#threading)
 6. [GUI](#gui)
 7. [Libraries](#libraries)
+8. [Further reading](#further-reading)
 
 ## Requirements
 
@@ -58,3 +59,7 @@ Once the user is happy with the colour selected and displayed, they can proceed 
 * HX711 Library by aguegu: https://github.com/aguegu/ardulibs.git
 
 Additional native C++ and QT libraries were also used.
+
+## Further Reading
+
+For further reading and detailed documentation on the classes, their functions and their members please [click here](https://pschiee.github.io/Perfect-Colour/html/index.html)
