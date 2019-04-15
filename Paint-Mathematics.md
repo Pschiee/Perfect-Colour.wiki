@@ -18,7 +18,9 @@ K = minimum (c,m,y);
 Now, in order to find the final values of Cyan, Magenta and Yellow do the following:
 
 C = c – K
+
 M = m – K
+
 Y = y - K
 
 This will give you the CMYK values on a range of [0,255], you can then convert them to a percentage of the colour by dividing by 255 and multiplying times 100.  However white is also necessary. The use of white can best be explained with an example:
@@ -32,19 +34,28 @@ We want to produce the following colour:
 The CMYK values can be calculated:
 
 c = 255 - R = 255 - 144 = 111
+
 m = 255 - G = 255 - 73 = 182
+
 y = 255 - B = 255 - 206 =  49
+
 
 K = minimum (c,m,y) = minimum (111, 182, 49) = 49
 
 C = c – K = 111 - 49 = 62
+
 M = m – K = 182 - 49 = 133
+
 Y = y - K = 49 - 49 = 0
 
 Now we can convert this to a percentage:
 
 C% =  62 * 100 / 255 = 24.31 %
+
 M% = 133 * 100 / 255 = 52.16 %
+
 Y% =  0 * 100 / 255 =  0 %
+
 K =  49 * 100 / 255 = 19.22 %
+
 
