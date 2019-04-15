@@ -38,3 +38,10 @@ With the application at the moment, the user will obtain the colour they are see
  <p align="right">
  <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
 	 title="Perfect Colour" width="70" height="70" ></a></p>
+
+**- Improvements to GUI:**
+
+Due to time constraints, the decision was made to make a more simple GUI that works well. However there are improvements that could be made. Minor cosmetic changes such as a more slick design could be included. Larger changes such as an improvement to the progress bar could be made. Currently it only registers once a colour has finished dispensing however in the future it would be ideal for it to increase proportionately to the amount of total paint dispensed. This may require a large overhaul in how the measurements are made and therefore it was not included in this design. Another feature to include would be a warning when the paint is running out. A number of ideas were discussed to include:
+* If the weight on the weight sensor is not changing then it can be determined to be out of paint.
+* Once the DC motor has been push for a certain amount of time then it is assumed no more paint is left.
+One benefit of doing this is so that the current amount of paint remaining could be stored so that the user can be warned before the paint is empty. It could then also determine if the colour can be made with the amount of paint left. However due to time constraints this cannot currently be implemented.
