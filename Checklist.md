@@ -4,7 +4,7 @@ With minimum latency the system allows the weight sensor to operate accurately w
 
 **2. Overall latency permitted between physical event and output (control output or display of data).**
 
-The project has three components which could contribute to the overall latency. These are the weight sensor, the stepper and DC motor. However, the total latency estimated for the project is negligible. 
+The project has three components which could contribute to the overall latency. These are the weight sensor, the stepper and DC motor. Of these, the weight sensor is the only one that causes any latency of note because of the running average feature and it requires 5 samples before it can provide a result. However, the total latency is still small enough that this is not an issue.
 
 **3. What deadlines need to be met?**
 
@@ -54,18 +54,17 @@ This was accomplished, and particularly good on Instagram, where you could not o
 
 NOTE: A more detailed list of our deadlines can be seen in the Gantt Chart on the <a href="https://github.com/Pschiee/Perfect-Colour/wiki/Project-Management">Project Management</a> section of the wiki:
 
-
 **4. What is the sampling rate?**
 
-The sampling rate is approximately 53Hz.
+The weight sensor is the only component that is being sampled and this is at a rate of the weight sensor is approximately 53Hz.
 
 **5. Buffering of data: how many samples?**
 
-The buffer holds five samples at a time and the average can be taken. This is used for the weight sensor as it disregards any faulty signals (for more information see our <a href="https://github.com/Pschiee/Perfect-Colour/wiki/Software">Software Wiki</a>).
+The buffer used holds five samples at a time and the average can be taken. This is used for the weight sensor as it disregards any faulty signals (for more information see our <a href="https://github.com/Pschiee/Perfect-Colour/wiki/Software">Software Wiki</a>).
 
 **6. How does the buffering impact on the realtime performance and how much latency is introduced?**
 
-The buffering does introduce some latency. Some latency is introduced during the weight sensing, because a running average has been taken. This running average consists of 5 samples and so this introduces a delay of 95ms to the system before a value is obtained. This can affect the paint dispensing, as the machine might dispense too much paint, therefore not obtaining the correct colour however because this delay is small and paint dispensing is not too fast, this doesn't have an impact.
+The buffering does introduce some latency during the weight sensing because a running average has been taken. This running average consists of 5 samples and so this introduces a delay of 95ms to the system before a value is obtained. This can affect the paint dispensing, as the machine might dispense too much paint, therefore not obtaining the correct colour however because this delay is small and paint dispensing is not too fast, this doesn't have an impact.
 
 **7. Postprocessing of data and how that introduces latencies / processor load?**
 
@@ -77,7 +76,7 @@ None.
 
 **9. What bus protocol should be used (I2C, SPI, ...) and why?**
 
-No communication protocols were implemented within the design.
+No communication protocols were implemented within the design. The weight sensor instead has its own protocol in which once the PD_SCK pin goes high, data is ready to be send
 
 **10. Low level implementation: kernel or userspace and why?**
 
