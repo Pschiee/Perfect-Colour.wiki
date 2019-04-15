@@ -26,7 +26,7 @@ It is so simple, yet no one has done it before...
 
 
  <p align="right">
- <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Perfect_Colour_Logo_01.png" 
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
 	 title="Perfect Colour" width="70" height="70" ></a></p>
 
 <!-- display the social media buttons in your README -->
