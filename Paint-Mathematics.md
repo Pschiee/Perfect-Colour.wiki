@@ -119,7 +119,8 @@ w = C + M + Y + K + W = 0.7956 + 3.66 + 0 + 0.3244 + 5.22 = 10g
 
 This should  be all you need to know to calculate the correct proportions.
 
-Resources:
+
+**Resources:**
 
 Colour conversion:  <a href="https://www.rapidtables.com/convert/color/rgb-to-cmyk.html">RGB to CMYK conversion </a>  
 
