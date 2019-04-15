@@ -143,3 +143,8 @@ We believe this product could help a lot of beginner painters that are inexperie
 
 Furthermore, the product demonstrates a good real-time performance, as otherwise a precise colour would not be obtained, as the incorrect proportions of the 5 colours would be used.
 
+
+
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
