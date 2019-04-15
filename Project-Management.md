@@ -39,3 +39,8 @@ Being highly experienced in CAD and 3D design, her role was to think and draw th
 
 In addition, she would be in charge of managing the social media accounts and promoting the product. This teammate had to use their artistic skills to create a logo and "image" of the product and promote it on several platforms (social media such as Instagram, Facebook, Twitter or Pinterest). Additionally, she was in charge of designing a website and filling the Github content. However, all the team members had an active participation on the Github, sharing their work through this platform.
 
+
+
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
