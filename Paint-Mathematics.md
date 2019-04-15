@@ -5,8 +5,11 @@ When a user chooses a colour in the PC Application, you can obtain the RGB (Red,
 Therefore, we must transform RGB values into CMYK. This is a simple conversion, as CMY are the complimentary colour of RGB respectively. Therefore, if both RGB and CMYK values are int he range of [0:255] then:
 
 c = 255 - R;
+
 m = 255 - G;
+
 y = 255 - B;
+
 
 In order to find the amount of Key (black):
 
