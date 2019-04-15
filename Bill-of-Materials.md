@@ -171,3 +171,8 @@ The following table represents the bill of materials for the project.
 </table>
 
 This project had a total budget of £75.00 from which almost £58.00 was spent. As mentioned before, the components listed in the second table have been provided by the University of Glasgow. However, their value has been estimated to be around £36.00. The structure was built using up-cycled materials and, therefore, no cost has been allocated. However, if a user decides to build the project using new material the estimated cost would be around £28.80 for the <a href="https://www.diy.com/departments/hardwood-plywood-sheet-th-12mm-w-1220mm-l-2440mm/1696275_BQ.prd?utm_source=google_cpc&utm_medium=shopping&utm_campaign=PX_GSC_Building_+_Generic&ppc_type=shopping&ds_kids=92700039226146592&gclid=EAIaIQobChMIraqdp6bS4QIV7ZTtCh3WdwewEAQYAiABEgK13vD_BwE&gclsrc=aw.ds">plywood</a> and £18.36 for the <a href="https://www.themetalstore.co.uk/products/aluminium-sheet-3mm-thick?fbclid=IwAR0DY52PoIg6wsfL7GXUeyL5uunh1f9prVTb3CL0ljnnSiEKTFc9h93VIu8">aluminium</a> used for the structure.
+
+
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
