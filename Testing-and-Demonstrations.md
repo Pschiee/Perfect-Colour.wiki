@@ -39,4 +39,4 @@ As you can see in the above video, the result was the following:
 
 ## Further Updates
 
-Further updates and tests will be posted on our <a href="https://www.adafruit.com/product/324?fbclid=IwAR3GwR4CQhVdYhT3cZNFeTGE3RfaLe5iUnt9qwcEn3wMOsOKjHMkQ6G65Xg">Youtubr</a> channel. Keep an eye on it for further updates and videos of the Final Demonstration.
+Further updates and tests will be posted on our <a href="https://www.youtube.com/channel/UCDqPn6UKjks0Gj6goHwIE5A">Youtube</a> channel. Keep an eye on it for further updates and videos of the Final Demonstration.
