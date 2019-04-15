@@ -25,6 +25,12 @@ The electrical design of the weight sensor was determined by the chip chosen. Th
 
 For the prototype, there are two 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the load cell through jumper cables.
 
+The weight sensor used for the design is shown on the figure below:
+
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/load_cell.jpg" 
+	 title="Load cell" width="600" height="450" ></a></p>
+
 (References: <a href="https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE">Loadcell sensor 24 bit ADC - HX711</a> and data sheet)
 
 **Stepper motor**
@@ -34,12 +40,24 @@ The stepper motor selected for the project requires a 12V supply. The initial de
 All components used within the prototype design of the electrical circuit are through hole due to their cost and availability at the electronics store.
 For the prototype, there are five 2-pin and one 4-pin MOLEX connectors used which are connected to the Raspberry Pi and the stepper motor through jumper cables.
 
+The stepper motor selested for the project can be seen below:
+
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/stepper_motor.jpg" 
+	 title="Stepper motor" width="600" height="450" ></a></p>
+
 (References: <a href="https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8">Dual Full-bridge Driver</a>)
 
 **DC motor**
 
 For the DC motor, there was no prototype schematic and PCB created as the one used for the stepper motor can be used for the initial testing. Both motors require identical chips (L298), however, the DC motor only requires a single H-bridge rectifier.
 Through testing this prototype design, it was found that it can operate at a maximum of 6V and a minimum of as little as 1-2V. Therefore, it was decided that for the final design it would be powered by the Raspberry Pi using the 5V pin supply (pin number 4).
+
+The DC motor selected for the project can be seen below:
+
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/DC_motor.jpg" 
+	 title="DC motor" width="600" height="450" ></a></p>
 
 **Schematics and PCB Prototypes**
 
