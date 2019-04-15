@@ -45,23 +45,24 @@ Through testing this prototype design, it was found that it can operate at a max
 
 **Schematics and PCB Prototypes**
 
-The schematic prototype created for the weight sensor can be found <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/Schematics/Weight_Sensor_Prototype"> HERE </a>.
-The schematic prototype created for the stepper and DC motor can be found <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/Schematics/Stepper_Motor_Prototype"> HERE </a>.
+The schematic prototype created for the weight sensor can be found <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/Schematics/Weight_Sensor_Prototype"> HERE</a>.
+The schematic prototype created for the stepper and DC motor can be found <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/Schematics/Stepper_Motor_Prototype"> HERE</a>.
 
-The PCB prototype designs are available <a href=""> HERE </a> for the weight sensor and <a href=""> HERE </a> for the stepper/DC motor.
+The PCB prototype designs are available <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/PCB_Design/PCB_Prototypes/Weight_Sensor"> HERE </a> for the weight sensor and <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/PCB_Design/PCB_Prototypes/Stepper_Motor"> HERE </a> for the stepper/DC motor.
+
+The figures <a href="https://github.com/Pschiee/Perfect-Colour/tree/master/Documentation/PCB_Design/PCB_Photos/Prototypes"> HERE</a> show the manufactured PCB prototype for the weight sensor and the stepper/DC motor.
 
 ## Final Design
 
-For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a shield). This would combine all designs previously used on one double-sided board.
+For the final design, it was decided that a PCB should be designed to fit on top of the Raspberry Pi (as a shield). This would combine all designs previously used on one double-sided board. The schematic created is available <a href="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/Schematics/PDF_Schematics/Pi_PCB_Final.pdf"> HERE</a>.
 
 The main change in the designs is that all through hole components used from the electronics store have been replaced by a surface mount version which allows a double-sided board design that fits on top of the Raspberry Pi and has the same dimensions.
 
-## Schematics
+The final PCB design is shown on the figure below:
 
-
-## PCB Designs
-
-
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/PCB_Design/Pi_Shield_PCB/Raspberry_Pi_Shield.PNG" 
+	 title="PCB Pi Shield" width="600" height="450" ></a></p>
 
 ## Manufactured Design
 
@@ -69,9 +70,9 @@ The final PCB manufactured can be seen on the following images:
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/PCB_Design/PCB_Photos/Pi_Shield/Pi_Shield_on_Pi.jpg" 
-	 title="PCB Final Design 1" width="600" height="450" ></a></p>
+	 title="PCB Final Design" width="600" height="450" ></a></p>
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/PCB_Design/PCB_Photos/Pi_Shield/Pi_Shield_Bottom_Side.jpg" 
-	 title="PCB Final Design 1" width="600" height="450" ></a></p>
+	 title="PCB Final Design 2" width="600" height="450" ></a></p>
 
