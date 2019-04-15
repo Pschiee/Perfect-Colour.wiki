@@ -41,5 +41,3 @@ You can follow the following steps:
 	 title="Manufactured Final Product" width="300" height="300" ></a></p>
 
 13. Paint the machine for aesthetical purposes
-## Software ##
-
