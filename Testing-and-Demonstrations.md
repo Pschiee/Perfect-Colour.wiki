@@ -2,7 +2,7 @@
 1. [First Acrylic Colour Test](#first-acrylic-colour-test)
 2. [First Water Test](#first-water-test)
 3. [First Paint Test](#first-paint-test)
-4. [Second Paint Test](#second-paint-test)
+4. [Further Updates](#further-updates)
 
 
 ## First Acrylic Colour Test
@@ -37,11 +37,6 @@ As you can see in the above video, the result was the following:
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Paint%20Test%201.jpg" 
 	 title=" Paint Test 1" width="300" height="400" ></a></p>
 
-## Second Paint Test
+## Further Updates
 
-Second and Final Test using Paint. Same as the previous test, the motors and sensors were working correctly. This time a picture of a real life colour was used.  Therefore, it could be compared to the real colour after, instead of to a colour in a screen. 
-
-The colour obtained was quite accurate. This test demonstrates that the machine works.
-
-<a href="https://www.youtube.com/watch?v=BCwkkFHPxvM" target="_blank"><img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/Youtube%20Water%20Test.png" 
-alt="Paint Test 2" width="340" height="300" border="10" /></a>
+Further updates and tests will be posted on our <a href="https://www.adafruit.com/product/324?fbclid=IwAR3GwR4CQhVdYhT3cZNFeTGE3RfaLe5iUnt9qwcEn3wMOsOKjHMkQ6G65Xg">Youtubr</a> channel. Keep an eye on it for further updates and videos of the Final Demonstration.
