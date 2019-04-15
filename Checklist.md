@@ -1,7 +1,9 @@
 **1. Assessment of the responsiveness of the application in the context of the task / environment.**
 
 
+
 **2. Overall latency permitted between physical event and output (control output or display of data).**
+
 
 
 **3. What deadlines need to be met?**
@@ -9,33 +11,37 @@
 There were several low level deadlines, but the most important ones were the following:
 
 - Logo Design by end of January:
-The logo represents the product and brand. Therefore, it must represent the product correctly and it must be visually appealing (specially when our target market is artists). In addition, the logo will be included in all social medias, the website, the Gthub,etc. Therefore, it must have a great quality so it can be manipulated and well seen with different backgrounds (dark or white) and different sizes. For that reason the logo was produced in 5 different formats and vectorized to make it have a good quality in any scenario.
+The logo represents the product and brand. Therefore, it must represent the product correctly and it must be visually appealing (specially when our target market is artists). In addition, the logo will be included in all social medias, the website, the Github,etc. Therefore, it must have a great quality so it can be manipulated and well seen with different backgrounds (dark or white) and different sizes. For that reason the logo was produced in 5 different formats and vectorized to make it have a good quality in any scenario.
 
 - Mechanical Design by the end of February: 
-Including 3D drawings.The structure should be designed by the end of February in order to allow plenty of time to manufacture. Leaving a long manufacturing time is necessary, as many parts have to be manufactured by external people on the mechanical lab, which is overloaded with work. Therefore, it takes them atleast a month to deal with orders. This goal was accomplished.
+Including 3D drawings.The structure should be designed by the end of February in order to allow plenty of time to manufacture. Leaving a long manufacturing time is necessary, as many parts have to be manufactured by external people on the mechanical lab, which is overloaded with work. Therefore, it takes them at least a month to deal with orders. This goal was accomplished.
 
 - Obtain all the main manufactured parts by the end of March:
-This goal was challenging to mee, as the mechanical lab wasoverloadedon work, and despite the constant reminders, it was hard to obtain things from them. Despite this was taken into account in the planning phase, it was not expected to take so long, and therefore the building process got shifted backwards.
+This goal was challenging to meet, as the mechanical lab was over loaded on work, and despite the constant reminders, it was hard to obtain things from them. Despite this was taken into account in the planning phase, it was not expected to take so long, and therefore the building process got shifted backwards.
 
-- Manufature Mechanical Product by 7th of March:
-This process should begin as soon as the mechanical parts are obtained and should be finished by the first week of March in order to allow time to test the final product. However, due to the delay in obtaining some parts from theMechanical Worksho, this goal was not met on time and th manufacture process was completely finished by the 13th of May.Nevertheless, the most important parts (caroussel and main structure with the adapters) were obtained and put together on time, leaving the last part to the manufacture of the base and box for the product and its integration with the main structure.
+- Manufacture Mechanical Product by 7th of March:
+This process should begin as soon as the mechanical parts are obtained and should be finished by the first week of March in order to allow time to test the final product. However, due to the delay in obtaining some parts from the Mechanical Workshop, this goal was not met on time and the manufacture process was completely finished by the 13th of May.Nevertheless, the most important parts (carousel and main structure with the adaptors) were obtained and put together on time, leaving the last part to the manufacture of the base and box for the product and its integration with the main structure.
 
 - PCB Prototype Design by end of February:
-This goal was accomplished on time. This allowed plenty of time to manufacture and test the prototype and making any adjustments tot he design before the next dealine.
+This goal was accomplished on time. This allowed plenty of time to manufacture and test the prototype and making any adjustments to the design before the next deadline.
 
 - PCB Final Design by end of March:
-This was again accomplished, with spare time before the deadline, so enough ime was allowed to mannufacture the PCB
+This was again accomplished, with spare time before the deadline, so enough time was allowed to manufacture the PCB.
 
-- PCB Manufacture and test by mid April: 
-A final functioning model of the PCB was finished (manufactured and tested) by the 7th of April.
+- PCB Manufacture and test by the 3rd of April: 
+A final functioning model of the PCB was finished (manufactured and tested) by the 3rd of April.
 
 - Initial components outsourced and ordered by the end of January:
-This would allow plenty of margin for changes, deivery problems, or faulty components. It was good to allow time for this, as several componentshave to be changed and new things had to be ordered afterwards.
+This would allow plenty of margin for changes, delivery problems, or faulty components. It was good to allow time for this, as several components have to be changed and new things had to be ordered afterwards.
 
-- Motor Code by ???: 
-This wouldbe the code that would spin the motor to the correct positionings for the paint.
+- Stepper motor code written by the end of February and tested on prototype hardware:
+This was used to spin the carousel so that the right paint would be under the DC motor when it has to be dispensed.
 
-- Weight Sensor Code by ???:
+- DC motor code written by the 7th of March: 
+This would be used as a linear actuator to dispense paint from the syringes.
+
+- Weight Sensor code written by the 14th of March:
+It was used to measure the weight of the paint dispensed from the syringes.
 
 - Create email account for the Product by 24th of January:
 This was done as it is an essential  in order to manage enquiries (if there were any) and create social media accounts.
@@ -54,6 +60,7 @@ NOTE: A more detailed list of our deadlines can be seen in the Gantt Chart on th
 
 **5. Buffering of data: how many samples?**
 
+The buffer holds five samples at a time and the average can be taken. This is used for the weight sensor as it disregards any faulty signals (for more information see our <a href="https://github.com/Pschiee/Perfect-Colour/wiki/Software">Software Wiki</a>).
 
 **6. How does the buffering impact on the realtime performance and how much latency is introduced?**
 
@@ -77,15 +84,18 @@ Callum
 
 **11. Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.**
 
+When the GUI commands the motor to rotate, there is minimum delay. A full rotation should take 6000ms and the total time from sending the command to completing the rotation is 6016ms. Therefore, there is only 16ms of latency.
 
 **12. How many threads are needed and/or how can the load be distributed to allow a responsive application?**
 
 
 **13. How to implement the GUI? Permitted refresh rate and latency resulted from it.**
 
+Due to the lack of latency, it was deemed that no refresh rate is needed.
 
 **14. Structure of the software in classes, associated unit tests to turn it into reliable software**
 
+This is described in the <a href="https://github.com/Pschiee/Perfect-Colour/wiki/Software">Software Wiki page</a>.
 
 **15. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**
 
@@ -93,6 +103,7 @@ The roles of the team are explained on the Project Management Section of the wik
 
 **16. How much time is allocated to hard, software and debugging and how is this interleaved?**
 
+The hardware and software's development was started as early as January. From the beginning the member in charge of the electronic hardware knew that it was crucial to develop prototype boards so that it would not delay the development and testing of the software. The first testing and debugging began at the end of February. The mechanical hardware development also started in January, however, due to the need of using the Mechanical Workshop, there was a slight delay in the delivery of some parts. Nevertheless, everything was fit together by the end of March and as soon as the final PCB was manufactured, the team could start the final testing and debugging. With the mechanical structure and the electronics everything was interwoven and, thus, the full system was tested and debugged.
 
 **17. Which version control software is used? How are releases / milestones done and numbered?**
 
@@ -127,7 +138,7 @@ After multiple tests we would deem the product to be a success for several reaso
 
 The project is definitively original, as no one has done an acrylic mixing machine before. It is rare for engineering and art to mix together, or for engineers to target making art more efficient. When the idea was thought of, it was consulted with several Fine Arts students. They had never thought of it before. When enquired how did they obtain the colour they desired, the answers were something along the lines of "there are techniques, but it is mainly trial and error". They all agree it is something that gets easier with time, however there is a lot of paint wasted on the process, and not every artist is willing to go through this long learning curve. Many of them will just choose to buy already made colours, which are pricey. However, none of them had thought of the existence of a machine like this. In addition, they were asked if they knew how the colours works mathematically (i.e. how to obtain the perfect proportions). None of them did. It is something intuitive for them. This is where engineering can come in handy, with heir objective and technical perspective on the problem, they just have to figure out the "mathematics of acrylics". Once this is solved, we are capable of designing a product that delivers this and will make a lot of painters happy.
 
-We believe this product could help a lot of beginner painters that are inexperienced in colour mixing. In addition, it can help hyperealistic painters that want to depict a very accurate picture  of reality. Furthermore, any painter that is interested in painting, but not really on the long preparation process to paint would benefit from the machine. 
+We believe this product could help a lot of beginner painters that are inexperienced in colour mixing. In addition, it can help hyper-realistic painters that want to depict a very accurate picture  of reality. Furthermore, any painter that is interested in painting, but not really on the long preparation process to paint would benefit from the machine. 
 
 Furthermore, the product demonstrates a good real-time performance, as otherwise a precise colour would not be obtained, as the incorrect proportions of the 5 colours would be used.
 
