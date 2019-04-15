@@ -55,9 +55,10 @@ Once the user is happy with the colour selected and displayed, they can proceed 
 ## Libraries
 
 * C++ thread library by Bernd Porr: 
-<a href="https://github.com/berndporr/cppThread.git">C++ Thread Bernd Porr</a>
+<a href="https://github.com/berndporr/cppThread.git">C++ Thread, Bernd Porr</a>
 
-* HX711 Library by aguegu: https://github.com/aguegu/ardulibs.git
+* HX711 Library by aguegu: <a href="https://github.com/aguegu/ardulibs.git">HX711, Aguegu</a>
+
 
 Additional native C++ and QT libraries were also used.
 
