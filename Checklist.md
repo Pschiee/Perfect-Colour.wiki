@@ -76,7 +76,7 @@ None.
 
 **9. What bus protocol should be used (I2C, SPI, ...) and why?**
 
-No communication protocols were implemented within the design. The weight sensor instead has its own protocol in which once the PD_SCK pin goes high, data is ready to be send
+No communication protocols were implemented within the design. The weight sensor instead has its own protocol which is further detailed in the <a href="https://github.com/Pschiee/Perfect-Colour/wiki/Software">Software Wiki page</a>.
 
 **10. Low level implementation: kernel or userspace and why?**
 
