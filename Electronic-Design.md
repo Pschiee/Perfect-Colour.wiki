@@ -2,9 +2,7 @@
 1. [Requirements](#requirements)
 2. [Prototypes](#prototypes)
 3. [Final Design](#final-design)
-4. [Schematics](#schematics)
-5. [PCB Designs](#pcb-designs)
-6. [Manufactured Design](#manufactured-design)
+4. [Manufactured Design](#manufactured-design)
 
 
 ## Requirements
