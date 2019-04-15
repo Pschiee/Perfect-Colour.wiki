@@ -55,7 +55,11 @@ Once the user is happy with the colour selected and displayed, they can proceed 
 
 ## Unit tests
 
-Three unit tests have been designed with different purposes. The first one tests the weight sensor. This is particularly useful as it checks to determine whether or not calibration has been done to an adequate level. 
+Three unit tests have been designed with different purposes. The first one (test_weight.cpp) tests the weight sensor. This is particularly useful as it determines whether or not calibration has been done to an adequate level and will pass or fail accordingly. If the reading without any weights on is greater than 0.3 then it is assumed calibration is not successful and it should be re-done. Once calibration testing has been done, the next stage of testing is the weight test- Placing a known weight on the scale and checking whether the value outputted is correct. If this does not pass the test then re calibration should be done as it is likely that the ratio value is incorrect.
+
+A unit test for the paint calculations has also been designed. It compares the amount of each colour that should be dispensed to the amount of paint that is calculated by the program as it is crucial that these are the same. If this test fails then the colour will be incorrect.
+
+The final unit test focuses on the operation of the carousel and rotating the paints. The time between each step of the motor is known and therefore the time for a full revolution can be calculated. During the unit test, the time calculated is compared to the actual time for a full revolution and will pass the test if they are within 50 ms of each other.
 
 ## Libraries
 
