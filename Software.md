@@ -2,7 +2,7 @@
 1. [Requirements](#requirements)
 2. [Stepper Motor](#stepper-motor)
 3. [DC Motor](#dc-motor)
-4. [HX711 Weight Sensor](#weight-sensor)
+4. [HX711 Weight Sensor](#hx711-weight-sensor)
 5. [Threading](#threading)
 6. [GUI](#gui)
 7. [Unit tests](#unit-tests)
