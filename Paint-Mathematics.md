@@ -27,7 +27,7 @@ The yellow colour (Y) is calculated from the blue (B') and black (K) colours:
 
 Y = (1-B'-K) / (1-K)
 
- However white is also necessary. The use of white can best be explained with an example:
+ However white is also necessary. The use of white can best be explained with an **example**:
 
 
 We want to produce the following colour:
@@ -121,6 +121,6 @@ This should  be all you need to know to calculate the correct proportions.
 
 Resources:
 
-Colour conversion:  <td> <a href="https://www.rapidtables.com/convert/color/rgb-to-cmyk.html">RGB to CMYK conversion </a> </td> 
+Colour conversion:  <a href="https://www.rapidtables.com/convert/color/rgb-to-cmyk.html">RGB to CMYK conversion </a>  
 
 
