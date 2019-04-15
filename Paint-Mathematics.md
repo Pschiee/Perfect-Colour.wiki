@@ -83,6 +83,13 @@ M = (1-G'-K) / (1-K) = (1-0.2863-0.1922) / (1-0.1922) = 0. 6456 = 64.56 %
 
 Y = (1-B'-K) / (1-K) = (1-0.8078-0.1922) / (1-0.1922) = 0 = 0 %
 
+As we can see, this CMYK values are correct:
+
+<p align="left">
+	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/RGB%20to%20CMYK.JPG" 
+	 title="RGB to CMYK Colour" width="300" height="300" ></a></p>
+
+
 Now, imagine the user requires 10 grams (w=10g) of paint. In order to calculate the grams of each colour we must do the following:
 
 T = C + M + + K = 0.301 + 0.6456 + 0 + 0.1922 = 1.1388
