@@ -57,6 +57,7 @@ The following table represents the bill of materials for the project.
     <td>1</td> 
     <td>7.99</td>
     <td> <a href="https://www.amazon.co.uk/Weight-Sensor-Weighing-Arduino-Raspberry-Black/dp/B07G25Y95L?th=1">Click here</a> </td>
+  </tr>
   <tr>
     <th>Diode</th>
     <td>Surface Mount 1N5819HW-7-F</td> 
@@ -72,6 +73,14 @@ The following table represents the bill of materials for the project.
     <td>4</td> 
     <td>0.90</td>
     <td> <a href="https://uk.rs-online.com/web/p/aluminium-capacitors/5369922/?relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D626572266C753D656E266D6D3D6D61746368616C6C26706D3D5E2828282872737C5253295B205D3F293F285C647B337D5B5C2D5C735D3F5C647B332C347D5B705061415D3F29297C283235285C647B387D7C5C647B317D5C2D5C647B377D2929292426706F3D3126736E3D592673723D2673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3533362D39393232267374613D3533363939323226&searchHistory=%7B%22enabled%22%3Atrue%7D">Click here</a> </td> 
+  </tr>
+  <tr>
+    <th>TOTAL</th>
+    <td></td> 
+    <td></td> 
+    <td></td> 
+    <td>57.94</td>
+    <td></td> 
   </tr>
 </table>
 
@@ -151,6 +160,14 @@ The following table represents the bill of materials for the project.
     <td>2.48</td>
     <td><a href="https://uk.rs-online.com/web/p/products/2204260/?tpr=1">Click here</a> </td>
   </tr>
+  <tr>
+    <th>TOTAL</th>
+    <td></td> 
+    <td></td> 
+    <td></td> 
+    <td>35.36</td>
+    <td></td> 
+  </tr>
 </table>
 
-This project had a total budget of £75.00 from which £57.94 was spent. The structure was built using up-cycled materials and, therefore, no cost has been allocated. However, if a user decides to build the project using new material the estimated cost would be around £...
+This project had a total budget of £75.00 from which almost £58.00 was spent. As mentioned before, the components listed in the second table have been provided by the University of Glasgow. However, their value has been estimated to be around £36.00. The structure was built using up-cycled materials and, therefore, no cost has been allocated. However, if a user decides to build the project using new material the estimated cost would be around £28.80 for the <a href="https://www.diy.com/departments/hardwood-plywood-sheet-th-12mm-w-1220mm-l-2440mm/1696275_BQ.prd?utm_source=google_cpc&utm_medium=shopping&utm_campaign=PX_GSC_Building_+_Generic&ppc_type=shopping&ds_kids=92700039226146592&gclid=EAIaIQobChMIraqdp6bS4QIV7ZTtCh3WdwewEAQYAiABEgK13vD_BwE&gclsrc=aw.ds">plywood</a> and ... for the aluminium used for the structure.
