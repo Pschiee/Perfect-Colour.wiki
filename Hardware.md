@@ -152,6 +152,11 @@ The final product looked like this:
  <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/Final%20Product%20Collage.jpg" 
 	 title="Manufactured Final Product" width="700" height="700" ></a></p>
 
+Once the structure was varnished it looked like this:
+<p align="center">
+ <img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Hardware/Images/final.jpg" 
+	 title="Manufactured Final Product1" width="700" height="700" ></a></p>
+
 
  <p align="right">
  <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
