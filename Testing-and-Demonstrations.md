@@ -40,3 +40,9 @@ As you can see in the above video, the result was the following:
 ## Further Updates
 
 Further updates and tests will be posted on our <a href="https://www.youtube.com/channel/UCDqPn6UKjks0Gj6goHwIE5A">Youtube</a> channel. Keep an eye on it for further updates and videos of the Final Demonstration.
+
+
+
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
