@@ -74,3 +74,9 @@ Additional native C++ and QT libraries were also used.
 ## Further Reading
 
 For further reading and detailed documentation on the classes, their functions and their members please [click here](https://pschiee.github.io/Perfect-Colour/html/index.html)
+
+
+
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
