@@ -79,7 +79,7 @@ The following table represents the bill of materials for the project.
     <td></td> 
     <td></td> 
     <td></td> 
-    <td>57.94</td>
+    <th>57.94</th>
     <td></td> 
   </tr>
 </table>
@@ -165,7 +165,7 @@ The following table represents the bill of materials for the project.
     <td></td> 
     <td></td> 
     <td></td> 
-    <td>35.36</td>
+    <th>35.36</th>
     <td></td> 
   </tr>
 </table>
