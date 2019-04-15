@@ -62,6 +62,8 @@ If you have already selected a colour please skip to step 7.
 
 **7.** The colour you have selected appears on the top right of the window. If you would like to clear back to the default colour (white) in the app or choose a different colour please press "clear". If this is the colour you want to produce press "Mix".
 
+This will open another window where you will be asked to input the amount of paint that you wish to dispense. Once a valid selection has been made, another window will pop up which displays the colour chosen. If you are still happy with it click "Start mixing". On the window you will be able to see which colours are being dispensed and the progress of the process.
+
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%207.jpeg" 
@@ -74,7 +76,7 @@ If you have already selected a colour please skip to step 7.
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%208.jpg" 
 	 title="Step 8.1" width="500" height="300" ></a></p>
 
-Then press the colour you would like to extract and press "Mix". The carousel will then rotate to bring that syringe to the opening so you can extract it.
+Then press the colour you would like to extract and press "Clean". The carousel will then rotate to bring that syringe to the opening so you can extract it.
 <p align="center">
 	<a href="https://enquiriesperfectco.wixsite.com/perfectcolour">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/PC%20App/App%20Step%206.png" 
