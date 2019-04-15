@@ -5,8 +5,9 @@
 4. [HX711 Weight Sensor](#weight-sensor)
 5. [Threading](#threading)
 6. [GUI](#gui)
-7. [Libraries](#libraries)
-8. [Further reading](#further-reading)
+7. [Unit tests](#unit-tests)
+8. [Libraries](#libraries)
+9. [Further reading](#further-reading)
 
 ## Requirements
 
@@ -51,6 +52,10 @@ The function of the "Browse" push button is to allow the user to access their co
 In case the user is not happy with the colour they can click on the "Clear" button which returns the white background colour of the text edit.
 
 Once the user is happy with the colour selected and displayed, they can proceed by clicking on the "Mix" button, this opens an input dialogue and is done through a `QInputDialog` class. This is where the user can select the amount of paint that they wish to dispense and click OK. After this step, the final step is to check the colour selected into the dialog box that comes up and press "Start mixing". This triggers the paint dispensing process by the Perfect Colour machine. The window comprises of a text edit box which shows what colour is being dispensed in real time. Moreover, it includes a `QCheckBox` class which operates in real time to tick the colours that have already been dispensed. Finally, this dialog window has a progress bar which states the progress made by the paint mixing machine depending on the paint that has been dispensed. This is enabled using the `QProgressBar` class.
+
+## Unit tests
+
+Three unit tests have been designed with different purposes. The first one tests the weight sensor. This is particularly useful as it checks to determine whether or not calibration has been done to an adequate level. 
 
 ## Libraries
 
