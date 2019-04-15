@@ -29,9 +29,9 @@ The weight sensor used for the design is shown on the figure below:
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/load_cell.jpg" 
-	 title="Load cell" width="600" height="450" ></a></p>
+	 title="Load cell" width="500" height="450" ></a></p>
 
-(References: <a href="https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE">Loadcell sensor 24 bit ADC - HX711</a> and data sheet)
+(Reference: <a href="https://www.sunrom.com/p/loadcell-sensor-24-bit-adc-hx711?fbclid=IwAR1Pt7weOizrl69Z0BOcsaCp5yHf_VqiHNaH7mKQHKF2QiYK1tnmVViblnE">Loadcell sensor 24 bit ADC - HX711</a> and data sheet)
 
 **Stepper motor**
 
@@ -46,7 +46,7 @@ The stepper motor selested for the project can be seen below:
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/stepper_motor.jpg" 
 	 title="Stepper motor" width="600" height="450" ></a></p>
 
-(References: <a href="https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8">Dual Full-bridge Driver</a>)
+(Reference: <a href="https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf?fbclid=IwAR3hdhfM-o9xZCkCZgcE4ycJ9Ov-PVhEaItQWZCVPQZEZJXUue8O50hGyx8">Dual Full-bridge Driver</a>)
 
 **DC motor**
 
@@ -57,7 +57,9 @@ The DC motor selected for the project can be seen below:
 
 <p align="left">
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Images/DC_motor.jpg" 
-	 title="DC motor" width="600" height="450" ></a></p>
+	 title="DC motor" width="500" height="450" ></a></p>
+
+(Reference: <a href="https://www.amazon.co.uk/Motor-Screw-Thread-Output-500RPM/dp/B0753H9G4Q/ref=sr_1_8?ie=UTF8&qid=1548698092&sr=8-8&keywords=linear%2Bactuator&th=1">DC 6V Gear Motor</a>)
 
 **Schematics and PCB Prototypes**
 
