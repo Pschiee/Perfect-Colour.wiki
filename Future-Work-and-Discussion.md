@@ -6,7 +6,7 @@ The wooden box and base could be produced in a more durable material that would 
 
 **- Upgrading the DC motor to a linear actuator:**
 
-Although a linear actuator was first considered, they were too expensive for the project budget. However, if a higher budget was available we would recommend the use of a linear actuator instead. It has several advantages, for example, it simplifies the mechanical design, so you do not have to make a  tube for the motor to travel through. They would have a longer pushing range, which would therefore allow you to use thinner syringes. This would decrease the diameter of the carousel, Therefore decreasing the size of the full structure, which would make the product more sellable. In addition, having thinner syringes would make the paint dispensing more controlled. Therefore, a higher accuracy could be obtained, as sometimes left-over paint falls onto the mix after the machine stops dispensing, which makes the proportions less accurate. A linear actuator might also provide more control when dispensing the paint.
+Although a linear actuator was first considered, they were too expensive for the project budget. However, if a higher budget was available we would recommend the use of a linear actuator instead. It has several advantages, for example, it simplifies the mechanical design, so you do not have to make a  tube for the motor to travel through. They would have a longer pushing range, which would therefore allow you to use thinner syringes. This would decrease the diameter of the carousel, Therefore decreasing the size of the full structure, which would make the product more sell-able. In addition, having thinner syringes would make the paint dispensing more controlled. Therefore, a higher accuracy could be obtained, as sometimes left-over paint falls onto the mix after the machine stops dispensing, which makes the proportions less accurate. A linear actuator might also provide more control when dispensing the paint.
 
 **- Smaller Syringes:**
 
@@ -33,7 +33,7 @@ It is important to note that the results obtained were measured with respect to 
 
 - White balancing:
 
-With the application at the moment, the user will obtain the colour they are seeing at the exact moment they take the picture. This might not be the true colour if the lighting is not neutral white, for example, yellow lighting will distort the original colour. This application is useful to paint the colours you see, if however, what the user wants to obtain is the real colour, independently of the lighting it was taken in, the a white balance settings option should be obtained. This would complicate the application, as it would have to include more complex image processig. However, it could be an additional feature in the future.
+With the application at the moment, the user will obtain the colour they are seeing at the exact moment they take the picture. This might not be the true colour if the lighting is not neutral white, for example, yellow lighting will distort the original colour. This application is useful to paint the colours you see, if however, what the user wants to obtain is the real colour, independently of the lighting it was taken in, the a white balance settings option should be obtained. This would complicate the application, as it would have to include more complex image processing. However, it could be an additional feature in the future.
 
  <p align="right">
  <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
