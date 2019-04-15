@@ -1,10 +1,10 @@
 **1. Assessment of the responsiveness of the application in the context of the task / environment.**
 
-
+With minimum latency the system allows the weight sensor to operate accurately which is critical as this is the real time aspect of the project. With the full project assembled the interactions of all the components in their environment worked well.
 
 **2. Overall latency permitted between physical event and output (control output or display of data).**
 
-
+The project has three components which could contribute to the overall latency. These are the weight sensor, the stepper and DC motor. However, the total latency estimated for the project is negligible. 
 
 **3. What deadlines need to be met?**
 
@@ -57,6 +57,7 @@ NOTE: A more detailed list of our deadlines can be seen in the Gantt Chart on th
 
 **4. What is the sampling rate?**
 
+The sampling rate is approximately 53Hz.
 
 **5. Buffering of data: how many samples?**
 
@@ -64,7 +65,7 @@ The buffer holds five samples at a time and the average can be taken. This is us
 
 **6. How does the buffering impact on the realtime performance and how much latency is introduced?**
 
-The buffering does introduce some latency. Some latency is introduced during the weight sensing, because a running averague has been taken. This can affect the paint dispensing, as the machine might dispense too much paint, therefore not obtaining the correct colour.
+The buffering does introduce some latency. Some latency is introduced during the weight sensing, because a running average has been taken. This running average consists of 5 samples and so this introduces a delay of 95ms to the system before a value is obtained. This can affect the paint dispensing, as the machine might dispense too much paint, therefore not obtaining the correct colour however because this delay is small and paint dispensing is not too fast, this doesn't have an impact.
 
 **7. Postprocessing of data and how that introduces latencies / processor load?**
 
@@ -72,11 +73,11 @@ There is no postprocesing of data.
 
 **8. How many channels?**
 
-There is only one channel??
+None.
 
 **9. What bus protocol should be used (I2C, SPI, ...) and why?**
 
-No buses were implemented within the design.
+No communication protocols were implemented within the design.
 
 **10. Low level implementation: kernel or userspace and why?**
 
