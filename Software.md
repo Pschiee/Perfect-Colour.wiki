@@ -61,7 +61,7 @@ Three unit tests have been designed with different purposes. The first one (test
 
 A unit test for the paint calculations has also been designed. It compares the amount of each colour that should be dispensed to the amount of paint that is calculated by the program as it is crucial that these are the same. If this test fails then the colour will be incorrect.
 
-The final unit test focuses on the operation of the carousel and rotating the paints. The time between each step of the motor is known and therefore the time for a full revolution can be calculated. During the unit test, the time calculated is compared to the actual time for a full revolution and will pass the test if they are within 50 ms of each other.
+The final unit test focuses on the operation of the carousel and rotating the paints. The time between each step of the motor is known and therefore the time for a full revolution can be calculated. During the unit test, the time calculated is compared to the actual time for a full revolution and will pass the test if they are within 50 ms of each other. If the time it takes to rotate is greater than 50 ms then it will fail the test. 
 
 ## Libraries
 
@@ -69,7 +69,6 @@ The final unit test focuses on the operation of the carousel and rotating the pa
 <a href="https://github.com/berndporr/cppThread.git">C++ Thread, Bernd Porr</a>
 
 * HX711 Library by aguegu: <a href="https://github.com/aguegu/ardulibs.git">HX711, Aguegu</a>
-
 
 Additional native C++ and QT libraries were also used.
 
