@@ -94,3 +94,6 @@ The final PCB manufactured can be seen on the following images:
 	<img src="https://github.com/Pschiee/Perfect-Colour/blob/master/Documentation/PCB_Design/PCB_Photos/Pi_Shield/Pi_Shield_Bottom_Side.jpg" 
 	 title="PCB Final Design 2" width="600" height="450" ></a></p>
 
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
