@@ -23,7 +23,33 @@ M = m – K
 
 Y = y - K
 
-This will give you the CMYK values on a range of [0,255], you can then convert them to a percentage of the colour by dividing by 255 and multiplying times 100.  However white is also necessary. The use of white can best be explained with an example:
+This will give you the CMYK values on a range of [0,255], you can then convert them to a percentage of the colour by dividing by 255 and multiplying times 100. 
+
+Alternatively, the following formulas can be used:
+
+R' = R/255
+
+G' = G/255
+
+B' = B/255
+
+The black key (K) color is calculated from the red (R'), green (G') and blue (B') colors:
+
+K = 1-max(R', G', B')
+
+The cyan color (C) is calculated from the red (R') and black (K) colors:
+
+C = (1-R'-K) / (1-K)
+
+The magenta color (M) is calculated from the green (G') and black (K) colors:
+
+M = (1-G'-K) / (1-K)
+
+The yellow color (Y) is calculated from the blue (B') and black (K) colors:
+
+Y = (1-B'-K) / (1-K)
+
+ However white is also necessary. The use of white can best be explained with an example:
 
 We want to produce the following colour:
 
@@ -57,5 +83,11 @@ M% = 133 * 100 / 255 = 52.16 %
 Y% =  0 * 100 / 255 =  0 %
 
 K =  49 * 100 / 255 = 19.22 %
+
+
+
+Resources:
+
+Colour conversion:  <td> <a href="https://www.rapidtables.com/convert/color/rgb-to-cmyk.html">RGB to CMYK conversion </a> </td> 
 
 
