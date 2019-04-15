@@ -76,11 +76,11 @@ There is only one channel??
 
 **9. What bus protocol should be used (I2C, SPI, ...) and why?**
 
-Callum
+No buses were implemented within the design.
 
 **10. Low level implementation: kernel or userspace and why?**
 
-Callum
+Using userspace for the project is because the implementation of C++ would be easier for all team members to understand the code.
 
 **11. Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.**
 
