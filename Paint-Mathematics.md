@@ -125,3 +125,6 @@ This should  be all you need to know to calculate the correct proportions.
 Colour conversion:  <a href="https://www.rapidtables.com/convert/color/rgb-to-cmyk.html">RGB to CMYK conversion </a>  
 
 
+ <p align="right">
+ <img src="https://github.com/Perfect-Colour/Perfect-Colour/blob/master/Images/Perfect_Colour_Logo_01.png" 
+	 title="Perfect Colour" width="70" height="70" ></a></p>
