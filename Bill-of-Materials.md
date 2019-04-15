@@ -16,7 +16,7 @@ The following table represents the bill of materials for the project.
     <td>5.99</td> 
     <td>1</td> 
     <td>5.99</td>
-    <td>  </td>
+    <td> <a href="https://www.amazon.co.uk/d/Conditional-Access-Modules/Portable-Electronic-Weighing-Arduino-Raspberry-Black/B01CBGHCD8/ref=sr_1_9?fbclid=IwAR3792FG-Nk-fWvZEpq-nbAfs8pgrJhC78vDLFHbhnyjowSz1xgLIXdd8Fc">Click here</a> </td>
   </tr>
   <tr>
     <th>Stepper Motor</th>
@@ -53,9 +53,9 @@ The following table represents the bill of materials for the project.
   <tr>
     <th>Weight Sensor Chip</th>
     <td>HX711 chip and PNP transistor</td> 
-    <td>8.99</td> 
+    <td>7.99</td> 
     <td>1</td> 
-    <td>8.99</td>
+    <td>7.99</td>
     <td> <a href="https://www.amazon.co.uk/Weight-Sensor-Weighing-Arduino-Raspberry-Black/dp/B07G25Y95L?th=1">Click here</a> </td>
   <tr>
     <th>Diode</th>
@@ -89,68 +89,68 @@ The following table represents the bill of materials for the project.
   </tr>
   <tr>
     <td>Raspberry Pi</td>
-    <td></td>
-    <td></td>
+    <td>Raspberry Pi 3 Model B SBC</td>
+    <td>28.39</td>
     <td>1</td>
-    <td></td>
-    <td></td>
+    <td>28.39</td>
+    <td><a href="https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8968660/">Click here</a> </td>
   </tr>
   <tr>
     <td>Resistor</th>
     <td>Surface Mount 10.0kOhm</td>
-    <td></td>
+    <td>0.01</td>
     <td>2</td>
-    <td></td>
-    <td></td>
+    <td>0.02</td>
+    <td><a href="https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/1251189/">Click here</a> </td>
   </tr>
   <tr>
     <td>Resistor</th>
     <td>Surface Mount 8.2kOhm</td>
-    <td></td>
+    <td>0.04</td>
     <td>1</td>
-    <td></td>
-    <td></td>
+    <td>0.04</td>
+    <td><a href="https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/6791727/">Click here</a> </td>
   </tr>
   <tr>
     <td>Resistor</td>
     <td>Surface Mount 1.0kOhm</td>
-    <td></td>
+    <td>0.036</td>
     <td>1</td>
-    <td></td>
-    <td></td>
+    <td>0.04</td>
+    <td><a href="https://uk.rs-online.com/web/p/surface-mount-fixed-resistors/2230427/">Click here</a> </td>
   </tr>
   <tr>
     <td>Capacitor</td>
     <td>Ceramic Surface Mount 100nanoFarad</td>
-    <td></td>
+    <td>0.12</td>
     <td>5</td>
-    <td></td>
-    <td></td>
+    <td>0.60</td>
+    <td><a href="https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/2644416/">Click here</a> </td>
   </tr>
   <tr>
     <td>Capacitor</td>
     <td>Ceramic Surface Mount 1microFarad</td>
-    <td></td>
+    <td>0.086</td>
     <td>3</td>
-    <td></td>
-    <td></td>
+    <td>0.26</td>
+    <td><a href="https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/4515770/">Click here</a> </td>
   </tr>
   <tr>
     <td>Connector</td>
     <td>4-pin connector</td>
-    <td></td>
+    <td>3.552</td>
     <td>1</td>
-    <td></td>
-    <td></td>
+    <td>3.53</td>
+    <td><a href="https://uk.rs-online.com/web/p/pcb-terminal-blocks/2204305/">Click here</a> </td>
   </tr>
   <tr>
     <td>Connector</td>
     <td>2-pin connector</td>
-    <td></td>
+    <td>1.236</td>
     <td>2</td>
-    <td></td>
-    <td></td>
+    <td>2.48</td>
+    <td><a href="https://uk.rs-online.com/web/p/products/2204260/?tpr=1">Click here</a> </td>
   </tr>
 </table>
 
-This project had a total budget of £75.00 from which £58.94 was spent. The structure was built using up-cycled materials and, therefore, no cost has been allocated. However, if a user decides to build the project using new material the estimated cost would be around £...
+This project had a total budget of £75.00 from which £57.94 was spent. The structure was built using up-cycled materials and, therefore, no cost has been allocated. However, if a user decides to build the project using new material the estimated cost would be around £...
